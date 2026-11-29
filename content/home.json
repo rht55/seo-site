@@ -2,41 +2,41 @@
   "eyebrow": "Richard Talbot · London",
   "headline": "Strategy, data, engineering and delivery. {One} person.",
   "intro": [
-    "I co-founded Totally Digital, I have worked in search since 2012, and I spent ten-plus years inside a software development company. That mix is the point. I can sell the priority to a board, pull the data myself, read the code and the logs with engineering, and stay on the job until it is live, measured and maintained. One owner from blank page to result.",
-    "When the tool does not exist, I build it. An engine that merges eight-plus data sources into checked, automated analysis for six clients every month. An AI answer tracking product behind our managed service for PR agencies. An experiment that had ChatGPT and Gemini repeating invented statistics within eight days. And the client results are published in our case studies: +800% organic traffic for M&C Saatchi Performance, in work I led."
+    "I co-founded Totally Digital, have worked in search since 2012, and spent ten-plus years inside a software development company. I can sell the priority to a board, pull the data myself, read the code with engineering, and stay until it is live and measured. One owner, from blank page to result.",
+    "When the tool does not exist, I build it: a reporting engine that checks its own work, an AI answer tracking product, and an experiment that had ChatGPT and Gemini repeating invented statistics within eight days."
   ],
   "primaryCta": "See the proof",
   "secondaryCta": "Get in touch",
   "photoAlt": "Richard Talbot in a dinner suit, sitting under a parasol",
   "tiles": [
     {
-      "big": "Co-founder",
-      "small": "and director of Totally Digital, London"
+      "big": "+800%",
+      "small": "organic traffic for M&C Saatchi Performance, in work I led"
     },
     {
-      "big": "Since 2012",
-      "small": "in search, from technical SEO to what AI answers say"
+      "big": "8 days",
+      "small": "for ChatGPT and Gemini to start repeating statistics I invented"
     },
     {
-      "big": "10+",
-      "small": "years inside a software development company. Engineering is home ground"
+      "big": "6 clients",
+      "small": "on a reporting engine that runs and checks itself, every month"
     }
   ],
   "recentHeading": "Start with the proof",
   "featured": [
     {
       "title": "The data and insight engine",
-      "note": "Eight-plus sources in, checked analysis out. Monthly, for six clients",
+      "note": "Eight-plus sources in, checked analysis out",
       "href": "/work#built"
     },
     {
       "title": "Totally Answers",
-      "note": "The AI answer tracking product I designed and built. In use with clients since July 2026",
+      "note": "The AI answer tracking product I designed and built",
       "href": "/work#built"
     },
     {
       "title": "We made up 1,636 statistics",
-      "note": "ChatGPT and Gemini were repeating them within eight days. 39 answers cited the site. None said the figure was invented",
+      "note": "ChatGPT and Gemini repeated them within eight days",
       "href": "https://totally.digital/case-studies/ai-assistants-invented-statistics/"
     }
   ]

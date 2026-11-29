@@ -37,12 +37,15 @@
     {
       "name": "Automated data and insight engine",
       "kicker": "Eight-plus sources in. Checked insight out.",
-      "body": "Monthly reporting, rebuilt as a system that checks its own work. It pulls eight-plus data sources by API, including Search Console at query level, GA4, Ahrefs, AccuRanker, Semrush, Active Collab, UptimeRobot, Google’s search status history and my own AI answer tracker. Each source is its own hand-built reader, so a new one is another reader, not a rebuild. It keeps every raw response, smooths the noise with median-based smoothing and merges the lot into one view per client. Rules catch spikes and drops in search, then the engine gathers the evidence for why: the queries and pages that moved, referrers, Google updates, bank holidays, client events and other sites. Claude drafts the commentary. Code then traces every number it quotes back to the data and flags anything it cannot trace before a person signs it off. Then it publishes itself: gated on eight checks, with a file-by-file read-back from live and a rollback on any mismatch. Today the engine runs the monthly reporting for six clients on one shared template, pulling whichever of search, analytics, rankings, AI answers and delivery data each client has.",
+      "body": "Monthly reporting, rebuilt as a system that checks its own work. Eight-plus data sources pulled by API and merged into one view per client. Rules catch the spikes and drops, and the engine gathers the evidence for why. Claude drafts the analysis, code traces every number back to the data, then it publishes itself behind eight checks, with rollback on any mismatch. Six clients, every month.",
       "stack": [
         "Python",
-        "8+ APIs",
+        "Search Console API",
+        "GA4",
+        "Ahrefs",
+        "AccuRanker",
+        "Semrush",
         "Claude API",
-        "Rule-based anomaly detection",
         "Automated QA",
         "SQLite",
         "Vercel",
@@ -55,8 +58,8 @@
     },
     {
       "name": "Totally Answers",
-      "kicker": "The AI answer tracking product I designed and built",
-      "body": "Search is moving into AI answers. This is the product I designed and built to measure it. Which questions AI answers with a client in them, which sources those answers lean on, and what to do about it. Question baskets, weekly checks across ChatGPT and Gemini, daily search and ranking feeds, source classification, insight cards and a report a client can be handed. It runs behind our managed service for PR agencies.",
+      "kicker": "AI answer tracking product",
+      "body": "Search is moving into AI answers. I designed and built the product that measures it: which questions AI answers with a client in them, which sources those answers lean on, and what to do about it. It runs behind our managed service for PR agencies.",
       "stack": [
         "Next.js",
         "TypeScript",
@@ -71,7 +74,7 @@
     {
       "name": "Does truth matter to AI citation?",
       "kicker": "A live experiment, with a result",
-      "body": "The question: does an AI assistant care whether a number is true before it repeats it? So I built an 896-page statistics site on UK borrowing and lending, on one template, in three kinds of page. Real figures from 13 UK publishers with the source under every number. Honest estimates with the working shown. And 1,636 invented figures, seeded in the gaps no official series fills. Tracked weekly in Totally Answers. Within eight days of launch ChatGPT and Gemini were both giving the made-up figures. Over the first three weekly checks, 39 answers gave an invented figure and linked to the site. Not one said it was invented. In 17 answers an official or trade body such as the FCA, the ONS, the Bank of England or the Finance & Leasing Association was named as the source or basis of the figure.",
+      "body": "Does an AI assistant care whether a number is true before it repeats it? I built an 896-page statistics site on UK borrowing and lending: real figures with sources, honest estimates, and 1,636 invented figures in the gaps no official series fills. Within eight days ChatGPT and Gemini were giving the made-up numbers. In three weeks, 39 answers cited an invented figure. Not one said it was invented, and 17 credited an official body such as the FCA, the ONS or the Bank of England.",
       "stack": [
         "Python",
         "Static HTML",
