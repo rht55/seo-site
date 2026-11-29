@@ -1,8 +1,8 @@
 {
   "title": "Contact",
-  "description": "Email or LinkedIn. London based, remote friendly, project and advisory work.",
-  "headline": "Two good {options}.",
-  "intro": "London, UK. Remote friendly. Project and advisory work, and the occasional messy middle.",
-  "emailNote": "Best for anything with detail attached.",
+  "description": "Got something that needs an owner? Email or LinkedIn. London based, remote friendly. Projects, advisory work and the bigger conversations.",
+  "headline": "Got something that needs an {owner}?",
+  "intro": "London, UK. Remote friendly. Projects, advisory work and the bigger conversations. Tell me what needs owning and I will tell you straight whether I am the right person for it.",
+  "emailNote": "Best for anything with detail attached. The messy version is fine.",
   "linkedinNote": "Best for a quick hello or an intro."
 }

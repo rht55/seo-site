@@ -1,11 +1,11 @@
 {
   "eyebrow": "Richard Talbot · London",
-  "headline": "Co-founder of Totally.Digital. Working the gap {between} strategy and shipping.",
+  "headline": "Strategy, data, engineering and delivery. {One} person.",
   "intro": [
-    "SEO and all things Search since 2012; ten years inside a software development company has taught me the hard part is never the idea. It’s all the teams who need to agree, the data nobody trusts, and then the change nobody owns, which somehow always ends up on me. That is the middle where I work.",
-    "I am technical enough to read the code and the logs, commercial enough to sell the priority to a board, make the trade-offs that matter, get the thing over the line, and measure whether it worked."
+    "I co-founded Totally Digital, I have worked in search since 2012, and I spent ten-plus years inside a software development company. That mix is the point. I can sell the priority to a board, pull the data myself, read the code and the logs with engineering, and stay on the job until it is live, measured and maintained. One owner from blank page to result.",
+    "When the tool does not exist, I build it. An engine that merges eight-plus data sources into checked, automated analysis for six clients every month. An AI answer tracking product behind our managed service for PR agencies. An experiment that had ChatGPT and Gemini repeating invented statistics within eight days. And the client results are published in our case studies: +800% organic traffic for M&C Saatchi Performance, in work I led."
   ],
-  "primaryCta": "See the work",
+  "primaryCta": "See the proof",
   "secondaryCta": "Get in touch",
   "photoAlt": "Richard Talbot in a dinner suit, sitting under a parasol",
   "tiles": [
@@ -15,29 +15,29 @@
     },
     {
       "big": "Since 2012",
-      "small": "in SEO, in all its forms"
+      "small": "in search, from technical SEO to what AI answers say"
     },
     {
       "big": "10+",
-      "small": "years inside a software development company"
+      "small": "years inside a software development company. Engineering is home ground"
     }
   ],
-  "recentHeading": "Three places to start",
+  "recentHeading": "Start with the proof",
   "featured": [
     {
+      "title": "The data and insight engine",
+      "note": "Eight-plus sources in, checked analysis out. Monthly, for six clients",
+      "href": "/work#built"
+    },
+    {
       "title": "Totally Answers",
-      "note": "AI answer tracking for PR agencies",
+      "note": "The AI answer tracking product I designed and built. In use with clients since July 2026",
       "href": "/work#built"
     },
     {
-      "title": "ONS business demography",
-      "note": "Six charts and a council lookup from the raw tables",
-      "href": "/work#built"
-    },
-    {
-      "title": "Playground lab: A short history of search",
-      "note": "Scroll it, drag it, get quizzed on it",
-      "href": "/lab/search-history"
+      "title": "We made up 1,636 statistics",
+      "note": "ChatGPT and Gemini were repeating them within eight days. 39 answers cited the site. None said the figure was invented",
+      "href": "https://totally.digital/case-studies/ai-assistants-invented-statistics/"
     }
   ]
 }

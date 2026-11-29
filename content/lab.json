@@ -2,7 +2,7 @@
   "title": "Lab",
   "description": "Interactive pieces built to test ideas and show the working. First up: a history of search you can scroll, drag and be quizzed on.",
   "headline": "Things built to {play} with.",
-  "intro": "A playground for ideas, interfaces and the odd bit of showing off. Each piece is small, finished and real.",
+  "intro": "A playground for ideas, interfaces and the odd bit of showing off. Each piece is small, finished and real. Go on, break something.",
   "pieces": [
     {
       "n": "01",
@@ -18,7 +18,7 @@
     {
       "n": "02",
       "title": "Deindexed",
-      "note": "Experiment quiz. Three levels of real technical defects to find, with an inspector in the window and hints when you need them.",
+      "note": "A puzzle with real technical defects to find. Three levels, an inspector in the window, and hints when you need them.",
       "href": "/lab/deindexed",
       "tags": [
         "Puzzle",
