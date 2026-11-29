@@ -36,7 +36,7 @@
   "projects": [
     {
       "name": "Automated data and insight engine",
-      "kicker": "Monthly reporting that checks its own homework",
+      "kicker": "Monthly reporting that checks itself",
       "body": "Eight-plus data sources are pulled by API and merged into one view per client. Rules flag the spikes and drops and collect the likely reasons, Claude drafts the commentary, and code checks every number it quotes against the data before anyone signs it off. Then it publishes itself, behind eight checks, and rolls back if the live page does not match. Every client, every month.",
       "stack": [
         "Python",
@@ -59,7 +59,7 @@
     {
       "name": "Totally Answers",
       "kicker": "AI answer tracking product",
-      "body": "People now ask ChatGPT what to buy, so somebody has to check what it says. I designed and built the product that does: which questions get answered with a client in them, which sources those answers lean on, and what to do about it. It runs behind our managed service for PR agencies.",
+      "body": "I designed and built this to track which questions AI answers with a client in them, which sources those answers lean on, and what to do about it. It runs behind our managed service for PR agencies.",
       "stack": [
         "Next.js",
         "TypeScript",
@@ -74,7 +74,7 @@
     {
       "name": "Does truth matter to AI citation?",
       "kicker": "A live experiment, with a result",
-      "body": "Does an AI assistant check whether a number is true before repeating it? I built an 896-page statistics site on UK borrowing and lending to find out: real figures with sources, honest estimates, and 1,636 invented figures in the gaps no official series fills. Within eight days ChatGPT and Gemini were quoting the invented ones. Over three weeks, 39 answers cited a made-up figure, none mentioned that it was made up, and 17 attributed it to an official body such as the FCA, the ONS or the Bank of England (who, for the record, had nothing to do with it).",
+      "body": "Does an AI assistant check whether a number is true before repeating it? I built an 896-page statistics site on UK borrowing and lending to find out: real figures with sources, honest estimates, and 1,636 invented figures in the gaps no official series fills. Within eight days ChatGPT and Gemini were quoting the invented ones. Over three weeks, 39 answers cited a made-up figure, none mentioned that it was made up, and 17 attributed it to an official body such as the FCA, the ONS or the Bank of England.",
       "stack": [
         "Python",
         "Static HTML",
@@ -115,7 +115,7 @@
     {
       "name": "Labrador",
       "kicker": "Chrome extension for real ChatGPT answers",
-      "body": "The API and the app give different answers, and clients read the app. Labrador captures real chatgpt.com answers and the sources they cite to CSV, then pushes them into Totally Answers. (My idea first. Others have since promoted theirs better.)",
+      "body": "The API and the app give different answers, and clients read the app. Labrador captures real chatgpt.com answers and the sources they cite to CSV, then pushes them into Totally Answers. My original idea that others then decided to copy / promote better.",
       "stack": [
         "Chrome MV3",
         "TypeScript"
@@ -191,7 +191,7 @@
     {
       "name": "Reading 28 agency websites",
       "kicker": "For an agency network’s member portal",
-      "body": "A members’ portal for an international network of communications agencies (unnamed, for now). Before asking 27 agencies to fill in a 36-field form for every case study, I had a pipeline read their 28 websites first: every page fetched, every case study pulled out by line number so nothing is retyped, and every passage checked back against its page. It found 266 case studies. An independent check of 796 judgements found 19 wrong, none serious. The agencies now correct a draft, which is a smaller ask than a blank form.",
+      "body": "A members’ portal for an international network of communications agencies (unnamed, for now). Before asking 27 agencies to fill in a 36-field form for every case study, I had a pipeline read their 28 websites first: every page fetched, every case study pulled out by line number so nothing is retyped, and every passage checked back against its page. It found 266 case studies. An independent check of 796 judgements found 19 wrong, none serious.",
       "stack": [
         "Python",
         "Headless Chrome",
@@ -408,7 +408,7 @@
   "skills": [
     {
       "title": "Running the whole thing",
-      "blurb": "Brief to live, including the dull parts.",
+      "blurb": "Brief to live.",
       "items": [
         "Taking a programme from brief to live across product, engineering and marketing",
         "Setting priorities a board can back, and making the trade-offs",
@@ -530,7 +530,7 @@
   ],
   "cta": {
     "headline": "Got a {messy middle}?",
-    "body": "Technical problems, data nobody trusts, products that need building, change nobody owns. That is usually where I get dropped in, and I have stopped pretending to mind.",
+    "body": "Technical problems, data nobody trusts, products that need building, change nobody owns. That is usually where I get dropped in.",
     "primary": "Get in touch",
     "secondary": "About me"
   }
