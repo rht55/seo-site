@@ -1,42 +1,42 @@
 {
   "eyebrow": "Richard Talbot · London",
-  "headline": "Strategy, data, engineering and delivery. {One} person.",
+  "headline": "I co-founded a search agency and ended up {building} its software.",
   "intro": [
-    "I co-founded Totally Digital, have worked in search since 2012, and spent ten-plus years inside a software development company. I can sell the priority to a board, pull the data myself, read the code with engineering, and stay until it is live and measured. One owner, from blank page to result.",
-    "When the tool does not exist, I build it: a reporting engine that checks its own work, an AI answer tracking product, and an experiment that had ChatGPT and Gemini repeating invented statistics within eight days."
+    "Totally Digital, London. I have worked in search since 2012 and spent ten-plus years inside a software development company, which is a long way of saying I can talk to a board in the morning and read the server logs in the afternoon, and that the change nobody owns tends to end up with me.",
+    "Lately that has meant building things: a reporting engine that checks its own homework for six clients, a product that tracks what AI assistants say about brands, and an experiment in which ChatGPT and Gemini began repeating statistics I had made up within eight days (they credited the Bank of England)."
   ],
-  "primaryCta": "See the proof",
+  "primaryCta": "See the work",
   "secondaryCta": "Get in touch",
   "photoAlt": "Richard Talbot in a dinner suit, sitting under a parasol",
   "tiles": [
     {
       "big": "+800%",
-      "small": "organic traffic for M&C Saatchi Performance, in work I led"
+      "small": "organic traffic for M&C Saatchi Performance, per the published case study"
     },
     {
       "big": "8 days",
-      "small": "for ChatGPT and Gemini to start repeating statistics I invented"
+      "small": "for ChatGPT and Gemini to start repeating statistics I had invented"
     },
     {
       "big": "6 clients",
-      "small": "on a reporting engine that runs and checks itself, every month"
+      "small": "whose monthly reporting now largely writes and checks itself"
     }
   ],
-  "recentHeading": "Start with the proof",
+  "recentHeading": "Three places to start",
   "featured": [
     {
       "title": "The data and insight engine",
-      "note": "Eight-plus sources in, checked analysis out",
+      "note": "Eight-plus data sources, one report, no copy and paste",
       "href": "/work#built"
     },
     {
       "title": "Totally Answers",
-      "note": "The AI answer tracking product I designed and built",
+      "note": "Tracks what AI assistants say about a brand, and where they got it",
       "href": "/work#built"
     },
     {
       "title": "We made up 1,636 statistics",
-      "note": "ChatGPT and Gemini repeated them within eight days",
+      "note": "ChatGPT and Gemini believed us within eight days",
       "href": "https://totally.digital/case-studies/ai-assistants-invented-statistics/"
     }
   ]

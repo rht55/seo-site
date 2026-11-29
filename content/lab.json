@@ -2,7 +2,7 @@
   "title": "Lab",
   "description": "Interactive pieces built to test ideas and show the working. First up: a history of search you can scroll, drag and be quizzed on.",
   "headline": "Things built to {play} with.",
-  "intro": "A playground for ideas, interfaces and the odd bit of showing off. Each piece is small, finished and real. Go on, break something.",
+  "intro": "A playground for ideas, interfaces and the odd bit of showing off. Each piece is small, finished and real.",
   "pieces": [
     {
       "n": "01",

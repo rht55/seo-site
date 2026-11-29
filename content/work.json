@@ -3,8 +3,8 @@
   "description": "What Richard Talbot has built, shipped and measured: an automated data and insight engine, an AI answer tracking product, experiments on what AI assistants repeat, digital PR data pieces, side products, and the published client results behind them.",
   "hero": {
     "eyebrow": "Work · index",
-    "headline": "Strategy is talk. This is what I’ve {built}, shipped and measured.",
-    "intro": "This is the part that exists: products, data engines, experiments and tools I have built and run myself, and the published numbers behind client work I led. A snapshot, not the full list. Quick example: 4 of the 20 Chrome extensions on my profile are ones I made."
+    "headline": "Things I’ve personally {built}, measured and shipped.",
+    "intro": "Strategy is the easy part to talk about, so this page is the other part: products, data engines, experiments and tools I built and still run, plus the published numbers from client work I led. It is a sample. (Of the 20 Chrome extensions on my profile, I wrote four.)"
   },
   "index": [
     {
@@ -20,7 +20,7 @@
     {
       "href": "#seo",
       "name": "seo/",
-      "note": "what you can hand me"
+      "note": "what I actually do"
     },
     {
       "href": "#toolbox",
@@ -30,14 +30,14 @@
   ],
   "built": {
     "eyebrow": "01 · Built",
-    "headline": "Shipped, not {slideware}.",
+    "headline": "Products and pieces that {exist}.",
     "intro": "Some for clients, some for the agency, some because the tool did not exist yet. All real, most still running."
   },
   "projects": [
     {
       "name": "Automated data and insight engine",
-      "kicker": "Eight-plus sources in. Checked insight out.",
-      "body": "Monthly reporting, rebuilt as a system that checks its own work. Eight-plus data sources pulled by API and merged into one view per client. Rules catch the spikes and drops, and the engine gathers the evidence for why. Claude drafts the analysis, code traces every number back to the data, then it publishes itself behind eight checks, with rollback on any mismatch. Six clients, every month.",
+      "kicker": "Monthly reporting that checks its own homework",
+      "body": "Client reporting used to mean a person, eight tabs and a long afternoon. Now eight-plus data sources are pulled by API and merged into one view per client. Rules flag the spikes and drops and collect the likely reasons, Claude drafts the commentary, and code checks every number it quotes against the data before anyone signs it off. Then it publishes itself, behind eight checks, and rolls back if the live page does not match. Six clients, every month.",
       "stack": [
         "Python",
         "Search Console API",
@@ -59,7 +59,7 @@
     {
       "name": "Totally Answers",
       "kicker": "AI answer tracking product",
-      "body": "Search is moving into AI answers. I designed and built the product that measures it: which questions AI answers with a client in them, which sources those answers lean on, and what to do about it. It runs behind our managed service for PR agencies.",
+      "body": "People now ask ChatGPT what to buy, so somebody has to check what it says. I designed and built the product that does: which questions get answered with a client in them, which sources those answers lean on, and what to do about it. It runs behind our managed service for PR agencies.",
       "stack": [
         "Next.js",
         "TypeScript",
@@ -74,7 +74,7 @@
     {
       "name": "Does truth matter to AI citation?",
       "kicker": "A live experiment, with a result",
-      "body": "Does an AI assistant care whether a number is true before it repeats it? I built an 896-page statistics site on UK borrowing and lending: real figures with sources, honest estimates, and 1,636 invented figures in the gaps no official series fills. Within eight days ChatGPT and Gemini were giving the made-up numbers. In three weeks, 39 answers cited an invented figure. Not one said it was invented, and 17 credited an official body such as the FCA, the ONS or the Bank of England.",
+      "body": "Does an AI assistant check whether a number is true before repeating it? I built an 896-page statistics site on UK borrowing and lending to find out: real figures with sources, honest estimates, and 1,636 invented figures in the gaps no official series fills. Within eight days ChatGPT and Gemini were quoting the invented ones. Over three weeks, 39 answers cited a made-up figure, none mentioned that it was made up, and 17 attributed it to an official body such as the FCA, the ONS or the Bank of England (who, for the record, had nothing to do with it).",
       "stack": [
         "Python",
         "Static HTML",
@@ -102,7 +102,7 @@
     {
       "name": "Botglass",
       "kicker": "What each AI bot actually receives",
-      "body": "Enter a URL and see how 25 named AI agents from 12 vendors are treated by that page. Not what the site owner assumes, what happens: what robots.txt says, what the server really returns under each bot’s user agent, Cloudflare and other bot-management challenges, the gap between raw and rendered text, and the content-use signals the site declares.",
+      "body": "Enter a URL and see how 25 named AI agents from 12 vendors are treated by that page: what robots.txt says, what the server actually returns under each bot’s user agent, Cloudflare and other bot-management challenges, the gap between raw and rendered text, and the content-use signals the site declares. The first two disagree more often than site owners expect.",
       "stack": [
         "Robots.txt (RFC 9309)",
         "HTTP probes",
@@ -115,7 +115,7 @@
     {
       "name": "Labrador",
       "kicker": "Chrome extension for real ChatGPT answers",
-      "body": "The data the API will never give you: what a signed-in person actually sees. So I built the extension that gets it. Labrador captures real chatgpt.com answers and the sources they cite to CSV, then pushes them into Totally Answers.",
+      "body": "The API and the app give different answers, and clients read the app. Labrador captures real chatgpt.com answers and the sources they cite to CSV, then pushes them into Totally Answers. (My idea first. Others have since promoted theirs better.)",
       "stack": [
         "Chrome MV3",
         "TypeScript"
@@ -179,7 +179,7 @@
     {
       "name": "Release watcher",
       "kicker": "The charts update themselves",
-      "body": "A data piece is only as good as its latest release, so these keep themselves current. A schedule reads the NHS England and ONS release pages, records a new edition, rebuilds the affected piece, checks it, re-renders the images and then promotes it. A second script updates the live pages over the WordPress API. It runs to the official release calendar, so it only spends compute when there is new data.",
+      "body": "A schedule reads the NHS England and ONS release pages, records a new edition, rebuilds the affected piece, checks it, re-renders the images and then promotes it. A second script updates the live pages over the WordPress API. It runs to the official release calendar, so it is not burning tokens on days when nothing has changed.",
       "stack": [
         "Python",
         "Scheduled runs",
@@ -308,7 +308,7 @@
   "receiptsSection": {
     "eyebrow": "02 · Receipts",
     "headline": "Numbers, with the {sources} attached.",
-    "intro": "Client work I led, with the figures as published in Totally Digital case studies. Each card links to the write-up, so you can check the method and not just take my word for it.",
+    "intro": "Client work I led, with the figures as published in Totally Digital case studies. Each card links to the write-up, so the method is there to check.",
     "caption": "Figures as published in each case study, with the period and method where the write-up gives them. Growth like this depends on the starting point, the sector and the client’s own team, so treat them as what happened there, not a promise of what happens next."
   },
   "receipts": [
@@ -388,14 +388,14 @@
     }
   ],
   "seoSection": {
-    "eyebrow": "03 · What you get",
-    "headline": "What you can {hand} me.",
-    "intro": "Since 2012, from agency floors to the founder’s chair, and still in the crawl files. Strategy at one end, hands on the keyboard at the other."
+    "eyebrow": "03 · The day job",
+    "headline": "What I {actually} do.",
+    "intro": "Since 2012, from agency floors to the founder’s chair, and still in the crawl files."
   },
   "skills": [
     {
-      "title": "Owning the delivery",
-      "blurb": "Hand it over. It gets scoped, built, shipped and measured.",
+      "title": "Running the whole thing",
+      "blurb": "Brief to live, including the dull parts.",
       "items": [
         "Taking a programme from brief to live across product, engineering and marketing",
         "Setting priorities a board can back, and making the trade-offs",
@@ -516,8 +516,8 @@
     "365 Business Finance"
   ],
   "cta": {
-    "headline": "Need someone to {own} it?",
-    "body": "Technical problems, data nobody trusts, products that need building, change nobody owns. Hand it over. I will scope it, build it, ship it and prove whether it worked.",
+    "headline": "Got a {messy middle}?",
+    "body": "Technical problems, data nobody trusts, products that need building, change nobody owns. That is usually where I get dropped in, and I have stopped pretending to mind.",
     "primary": "Get in touch",
     "secondary": "About me"
   }

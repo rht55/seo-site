@@ -28,8 +28,14 @@ const home = JSON.parse(readFileSync(new URL("../content/home.json", import.meta
 // hand-built readers, not a plug-in for "any" source. Add a pattern here whenever a
 // review finds a new over-claim, so it cannot come back.
 const OVERCLAIMS = [/\bany (data ?sources?|datasets?|APIs?)\b(?! the data lives behind)/i];
+// Advert-speak the style guide rules out (docs/STYLE.md). Add new offenders here.
+const STYLE = [/hand it over/i, /\bslideware\b/i, /\{?\bone\}? person\b/i, /[—–]/, /!/, /\bend to end\b/i, /\bthat mix is the point\b/i, /\bneeds an owner\b/i];
 for (const f of ["site", "home", "about", "work", "contact", "lab"]) {
   const text = readFileSync(new URL(`../content/${f}.json`, import.meta.url), "utf8");
+  for (const re of STYLE) {
+    const m = text.match(re);
+    if (m) problems.push(`${f}.json: style "${m[0]}" (see docs/STYLE.md)`);
+  }
   for (const re of OVERCLAIMS) {
     const m = text.match(re);
     if (m) problems.push(`${f}.json: over-claim "${m[0]}" (see OVERCLAIMS in scripts/check-content.mjs)`);

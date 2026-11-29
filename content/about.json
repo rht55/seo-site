@@ -1,10 +1,10 @@
 {
   "title": "About",
   "description": "Rick Talbot: co-founder and director of Totally Digital. In search since 2012, ten-plus years inside a software development company, working across strategy, data, engineering and delivery. Also cycling, coffee, finance and an early interest in AI.",
-  "headline": "Hand it over. It gets {shipped}.",
+  "headline": "I work in the gap {between} the strategy and the code.",
   "paragraphs": [
-    "I have worked in search in every form it takes since 2012, and I spent ten-plus years inside a software development company. So engineering is a department I work in, not one I hand things to. As co-founder and director of Totally Digital I sit between product, marketing, engineering and the board. I translate the constraints, make the trade-offs and get the change live.",
-    "What I do best is take something big and messy and own it end to end. Data nobody trusts becomes a pipeline that checks itself. A question nobody can answer becomes an experiment with a published result. A tool that does not exist gets designed, built, shipped and run. Migrations, re-platforms, measurement, AI search and the products behind them, for B2C and B2B brands. You get the strategy and the person who can build it, in the same meeting.",
+    "I have worked in search in most of the forms it takes since 2012, and spent ten-plus years inside a software development company, so engineering is a department I sit in and not one I send tickets to. As co-founder and director of Totally Digital I end up between product, marketing, engineering and the board, translating each to the others and getting the change live.",
+    "The work I like best is the large, untidy kind: data nobody quite trusts, a question nobody can answer, a tool that does not exist yet. The first usually becomes a pipeline that checks itself, the second an experiment, and the third something I build and then, inevitably, have to maintain. Migrations, re-platforms, measurement and AI search, for B2C and B2B brands.",
     "Off-screen: cycling, coffee (I ran [The Specialty Coffee Company](http://www.thespecialtycoffeecompany.com/), a mildly successful online shop, for a while), running (short distances), finance and economics, and an unhealthy interest in how AI is changing the world, from well before it was cool. I was emailing Ray Kurzweil at Google in 2011 and reading Superintelligence back in 2018."
   ],
   "primaryCta": "See what I’ve built",
