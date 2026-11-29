@@ -3,7 +3,7 @@
   "headline": "I co-founded a search agency and ended up {building} its software.",
   "intro": [
     "Totally Digital, London. I have worked in search since 2012 and spent ten-plus years inside a software development company, which is a long way of saying I can talk to a board in the morning and read the server logs in the afternoon, and that the change nobody owns tends to end up with me.",
-    "Lately that has meant building things: a reporting engine that checks its own homework for six clients, a product that tracks what AI assistants say about brands, and an experiment in which ChatGPT and Gemini began repeating statistics I had made up within eight days (they credited the Bank of England)."
+    "Lately that has meant building things: a reporting engine that checks its own homework for our clients, a product that tracks what AI assistants say about brands, and an experiment in which ChatGPT and Gemini began repeating statistics I had made up within eight days (they credited the Bank of England)."
   ],
   "primaryCta": "See the work",
   "secondaryCta": "Get in touch",
@@ -18,8 +18,8 @@
       "small": "for ChatGPT and Gemini to start repeating statistics I had invented"
     },
     {
-      "big": "6 clients",
-      "small": "whose monthly reporting now largely writes and checks itself"
+      "big": "8+",
+      "small": "data sources merged into client reporting that largely writes and checks itself"
     }
   ],
   "recentHeading": "Three places to start",

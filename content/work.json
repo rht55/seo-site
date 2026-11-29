@@ -37,7 +37,7 @@
     {
       "name": "Automated data and insight engine",
       "kicker": "Monthly reporting that checks its own homework",
-      "body": "Client reporting used to mean a person, eight tabs and a long afternoon. Now eight-plus data sources are pulled by API and merged into one view per client. Rules flag the spikes and drops and collect the likely reasons, Claude drafts the commentary, and code checks every number it quotes against the data before anyone signs it off. Then it publishes itself, behind eight checks, and rolls back if the live page does not match. Six clients, every month.",
+      "body": "Eight-plus data sources are pulled by API and merged into one view per client. Rules flag the spikes and drops and collect the likely reasons, Claude drafts the commentary, and code checks every number it quotes against the data before anyone signs it off. Then it publishes itself, behind eight checks, and rolls back if the live page does not match. Every client, every month.",
       "stack": [
         "Python",
         "Search Console API",
@@ -54,7 +54,7 @@
       "href": "https://dashboards.totally.digital",
       "cta": "dashboards.totally.digital",
       "wide": true,
-      "status": "Live for six clients"
+      "status": "Live for clients"
     },
     {
       "name": "Totally Answers",
@@ -102,7 +102,7 @@
     {
       "name": "Botglass",
       "kicker": "What each AI bot actually receives",
-      "body": "Enter a URL and see how 25 named AI agents from 12 vendors are treated by that page: what robots.txt says, what the server actually returns under each bot’s user agent, Cloudflare and other bot-management challenges, the gap between raw and rendered text, and the content-use signals the site declares. The first two disagree more often than site owners expect.",
+      "body": "Enter a URL and see how 25 named AI agents from 12 vendors are treated by that page: what robots.txt says, what the server actually returns under each bot’s user agent, Cloudflare and other bot-management challenges, the gap between raw and rendered text, and the content-use signals the site declares.",
       "stack": [
         "Robots.txt (RFC 9309)",
         "HTTP probes",
@@ -186,6 +186,19 @@
         "WordPress REST"
       ],
       "status": "Running weekly",
+      "wide": false
+    },
+    {
+      "name": "Reading 28 agency websites",
+      "kicker": "For an agency network’s member portal",
+      "body": "A members’ portal for an international network of communications agencies (unnamed, for now). Before asking 27 agencies to fill in a 36-field form for every case study, I had a pipeline read their 28 websites first: every page fetched, every case study pulled out by line number so nothing is retyped, and every passage checked back against its page. It found 266 case studies. An independent check of 796 judgements found 19 wrong, none serious. The agencies now correct a draft, which is a smaller ask than a blank form.",
+      "stack": [
+        "Python",
+        "Headless Chrome",
+        "Claude",
+        "Firebase"
+      ],
+      "status": "In progress",
       "wide": false
     },
     {
