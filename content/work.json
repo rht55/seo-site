@@ -101,8 +101,8 @@
     },
     {
       "name": "Botglass",
-      "kicker": "What each AI bot actually receives",
-      "body": "Enter a URL and see how 25 named AI agents from 12 vendors are treated by that page: what robots.txt says, what the server actually returns under each bot’s user agent, Cloudflare and other bot-management challenges, the gap between raw and rendered text, and the content-use signals the site declares.",
+      "kicker": "AI agent emulator",
+      "body": "I was annoyed that every AI bot emulator was a single check with no detail. None of them told me which user agent was used or what I was missing, and there is now so much to consider, training crawlers plus live checks, Cloudflare and its automatic rules, that it needed one tool to bring it all together. That tool didn’t exist, so I built it. It runs in the cloud and checks each page live through an API call.",
       "stack": [
         "Robots.txt (RFC 9309)",
         "HTTP probes",
