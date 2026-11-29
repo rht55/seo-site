@@ -4,7 +4,7 @@
   "hero": {
     "eyebrow": "Work · index",
     "headline": "Things I’ve personally {built}, measured and shipped.",
-    "intro": "Strategy is the easy part to talk about, so this page is the other part: products, data engines, experiments and tools I built and still run, plus the published numbers from client work I led. It is a sample. (Of the 20 Chrome extensions on my profile, I wrote four.)"
+    "intro": "Strategy is the easy part to talk about, so this page is the other part: products, data engines, experiments and tools I built and still run, plus the published numbers from client work I led. It is a sample. Since June 2026 the full count is six websites designed and built from scratch, about 950 commits across 22 projects, and four of the 20 extensions in the Chrome I am typing this into."
   },
   "index": [
     {
@@ -31,7 +31,7 @@
   "built": {
     "eyebrow": "01 · Built",
     "headline": "Products and pieces that {exist}.",
-    "intro": "Some for clients, some for the agency, some because the tool did not exist yet. All real, most still running."
+    "intro": "Some for clients, some for the agency, some because the tool did not exist yet. Six of them are whole websites, designed and built this year. All real, most still running."
   },
   "projects": [
     {
