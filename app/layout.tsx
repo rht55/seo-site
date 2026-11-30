@@ -152,7 +152,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
           <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3 border-t hairline px-5 py-5 font-mono text-[0.7rem] text-muted sm:px-8">
             <span>© {new Date().getFullYear()} Richard Talbot</span>
-            <span>Next.js 16 · Tailwind 4 · Geist and Instrument Serif · Vercel</span>
           </div>
         </footer>
       </body>

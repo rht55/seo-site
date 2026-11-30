@@ -10,11 +10,13 @@ All the copy lives in `content/*.json`. The code reads it; the design does not c
 
 Conventions inside the text:
 - Wrap the word that should be italic and green in curly braces: `the gap {between} strategy`.
-- A link in a paragraph is written `[the words](https://the-url)`.
+- A link is written `[the words](https://the-url)`. It only works in About paragraphs, About side panel facts and the extra line on a case study result.
+- The three Home "places to start" links point at a Work card: `/work#` then the card name in lower case with hyphens (`/work#gaitio`). Rename a card and its link needs retyping.
+- Project cards with Side project ticked show under the second heading on the Work page.
 - Project cards: leave Link empty for no link; leave Status empty for no badge; Double-width card is only for one card at a time.
 
 ## Before a bigger copy change goes live
-Run `npm run check:content`. It fails on a dead link, a duplicate or incomplete project card, more than one double-width card, or a phrase a review has already caught as an over-claim (the list is `OVERCLAIMS` in `scripts/check-content.mjs`; add to it whenever a review finds a new one). It cannot tell whether a claim is true: every number and "I built" on the site should trace to a case study, a live page or the project's own repo.
+Run `npm run check:content`. It fails on a dead link (card links, case study links and links typed into the copy), a link typed into a field that would show it as raw brackets, a Home link that does not land on a Work card, a duplicate or incomplete project card, more than one double-width card, or a phrase a review has already caught as an over-claim (the list is `OVERCLAIMS` in `scripts/check-content.mjs`; add to it whenever a review finds a new one). It cannot tell whether a claim is true: every number and "I built" on the site should trace to a case study, a live page or the project's own repo.
 
 ## If a change does not show up
 Give it a minute and hard-refresh. If it is still the old text, the build failed: open https://vercel.com, pick seo-site, and the Deployments list shows the red one and why. Clearing a field in Pages CMS removes it from the file, and the pages are written to cope with that, so a failed build means something else and is worth a message.

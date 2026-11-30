@@ -75,7 +75,7 @@ content:
           - name: note
             type: string
           - name: href
-            label: Link (path on this site, like /work#built)
+            label: "Link. For a Work card: /work# then the card name in lower case, hyphens for spaces, no punctuation, like /work#gaitio"
             type: string
 
   - name: about
@@ -94,7 +94,7 @@ content:
         label: Paragraphs
         type: text
         list: true
-        description: "A link is written as [the words](https://the-url)."
+        description: "A link is written [the words](https://the-url)."
       - name: facts
         label: Side panel facts
         type: object
@@ -106,6 +106,7 @@ content:
             type: string
           - name: value
             type: string
+            description: "A link is written [the words](https://the-url)."
       - name: primaryCta
         label: Black button
         type: string
@@ -194,6 +195,12 @@ content:
           - name: wide
             label: Double-width card
             type: boolean
+          - name: side
+            label: Side project (shown under the second heading)
+            type: boolean
+      - name: sideProjectsHeading
+        label: "Built: side projects heading"
+        type: string
       - name: smallThingsHeading
         label: "Built: small stuff heading"
         type: string
@@ -235,6 +242,9 @@ content:
             type: string
           - name: what
             type: text
+          - name: note
+            label: "Extra line (optional). Link it like [text](https://...)"
+            type: string
           - name: href
             label: Case study link
             type: string

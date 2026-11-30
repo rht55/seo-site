@@ -2,7 +2,7 @@
   "title": "Work",
   "hero": {
     "eyebrow": "Work · index",
-    "headline": "Things I’ve personally {built}, measured and shipped.",
+    "headline": "Things I’ve {built}, measured and shipped.",
     "intro": "SEO and general strategy is the easy part to talk about and the most difficult one to prove: but the products, data engines, experiments and tools I built and still run, plus the published numbers from client work I led and an overview of what I do, are on this page. It is still just a small sample. A roundup of 2026 as measured in the last week of November: the count is six websites designed and built, 950 commits across 22 projects, and four extensions in the Chrome I am typing this into."
   },
   "index": [
@@ -221,7 +221,8 @@
         "Companies House API",
         "Claude API"
       ],
-      "wide": false
+      "wide": false,
+      "side": true
     },
     {
       "name": "Lil’ Shelf",
@@ -234,7 +235,8 @@
       ],
       "href": "https://lilshelf.com",
       "cta": "lilshelf.com",
-      "wide": false
+      "wide": false,
+      "side": true
     },
     {
       "name": "Ginapper",
@@ -247,7 +249,8 @@
       ],
       "href": "https://ginapper.com",
       "cta": "ginapper.com",
-      "wide": false
+      "wide": false,
+      "side": true
     },
     {
       "name": "Now Then BMX",
@@ -261,7 +264,8 @@
       ],
       "href": "https://nowthenbmx.com",
       "cta": "nowthenbmx.com",
-      "wide": false
+      "wide": false,
+      "side": true
     },
     {
       "name": "The Beans",
@@ -275,7 +279,8 @@
         "PWA"
       ],
       "status": "In daily use",
-      "wide": false
+      "wide": false,
+      "side": true
     },
     {
       "name": "Deckhand",
@@ -287,9 +292,11 @@
         "Claude API"
       ],
       "status": "Pilot",
-      "wide": false
+      "wide": false,
+      "side": true
     }
   ],
+  "sideProjectsHeading": "Side projects",
   "smallThingsHeading": "And the small stuff",
   "smallThings": [
     {
@@ -345,7 +352,8 @@
           "to": 569,
           "label": "ranking clearing keywords, from 246"
         }
-      ]
+      ],
+      "note": "[Retained by public tender in 2026](https://www.find-tender.service.gov.uk/Notice/053452-2026)"
     },
     {
       "client": "M&C Saatchi Performance",

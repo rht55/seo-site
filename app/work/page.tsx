@@ -3,7 +3,7 @@ import Link from "next/link";
 import Spotlight from "../../components/Spotlight";
 import CountUp from "../../components/CountUp";
 import Marquee from "../../components/Marquee";
-import { Accent } from "../../components/Inline";
+import { Accent, Prose } from "../../components/Inline";
 import { work, cardId } from "../../content";
 import type { Project, Receipt, Skill, SmallThing, IndexItem } from "../../content/types";
 
@@ -14,10 +14,46 @@ export const metadata: Metadata = {
 };
 
 const projects: Project[] = work.projects ?? [];
+const mainProjects = projects.filter((p) => !p.side);
+const sideProjects = projects.filter((p) => p.side);
 const smallThings: SmallThing[] = work.smallThings ?? [];
 const receipts: Receipt[] = work.receipts ?? [];
 const skills: Skill[] = work.skills ?? [];
 const index: IndexItem[] = work.index ?? [];
+
+function Card({ p, side = false }: { p: Project; side?: boolean }) {
+  // Side project cards sit under their own h3, so their names go one level down.
+  const Name = side ? "h4" : "h3";
+  return (
+    <Spotlight id={cardId(p.name)} as="li" className={`flex scroll-mt-24 flex-col rounded-2xl p-6 ${p.wide ? "md:col-span-2" : ""}`}>
+      <div className="flex items-start justify-between gap-4">
+        <div>
+          <p className="eyebrow">{p.kicker}</p>
+          <Name className="mt-2 text-xl font-semibold">{p.name}</Name>
+        </div>
+        {p.status && (
+          <span className="shrink-0 rounded-full border hairline px-2.5 py-1 font-mono text-[0.65rem] uppercase tracking-wider text-muted">
+            {p.status}
+          </span>
+        )}
+      </div>
+      <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">{p.body}</p>
+      <div className="mt-5 flex flex-wrap items-center gap-1.5">
+        {(p.stack ?? []).map((s) => (
+          <span key={s} className="rounded-md bg-accent-soft px-2 py-0.5 font-mono text-[0.68rem] text-fg">
+            {s}
+          </span>
+        ))}
+      </div>
+      {p.href && (
+        <a href={p.href} target="_blank" rel="noreferrer" className="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-accent">
+          {p.cta ?? "Visit"}
+          <span aria-hidden>↗</span>
+        </a>
+      )}
+    </Spotlight>
+  );
+}
 
 function Section({
   id,
@@ -79,36 +115,23 @@ export default function WorkPage() {
       {/* Built */}
       <Section id="built" eyebrow={work.built.eyebrow} title={work.built.headline} intro={work.built.intro}>
         <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-          {projects.map((p) => (
-            <Spotlight key={p.name} id={cardId(p.name)} as="li" className={`flex scroll-mt-24 flex-col rounded-2xl p-6 ${p.wide ? "md:col-span-2" : ""}`}>
-              <div className="flex items-start justify-between gap-4">
-                <div>
-                  <p className="eyebrow">{p.kicker}</p>
-                  <h3 className="mt-2 text-xl font-semibold">{p.name}</h3>
-                </div>
-                {p.status && (
-                  <span className="shrink-0 rounded-full border hairline px-2.5 py-1 font-mono text-[0.65rem] uppercase tracking-wider text-muted">
-                    {p.status}
-                  </span>
-                )}
-              </div>
-              <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">{p.body}</p>
-              <div className="mt-5 flex flex-wrap items-center gap-1.5">
-                {(p.stack ?? []).map((s) => (
-                  <span key={s} className="rounded-md bg-accent-soft px-2 py-0.5 font-mono text-[0.68rem] text-fg">
-                    {s}
-                  </span>
-                ))}
-              </div>
-              {p.href && (
-                <a href={p.href} target="_blank" rel="noreferrer" className="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-accent">
-                  {p.cta ?? "Visit"}
-                  <span aria-hidden>↗</span>
-                </a>
-              )}
-            </Spotlight>
+          {mainProjects.map((p) => (
+            <Card key={p.name} p={p} />
           ))}
         </ul>
+
+        {sideProjects.length > 0 && (
+          <>
+            <h3 id="side-projects" className="eyebrow mt-14 scroll-mt-24">
+              {work.sideProjectsHeading ?? "Side projects"}
+            </h3>
+            <ul className="mt-5 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+              {sideProjects.map((p) => (
+                <Card key={p.name} p={p} side />
+              ))}
+            </ul>
+          </>
+        )}
 
         <div className="mt-10 rounded-2xl border hairline p-6 sm:p-8">
           <p className="eyebrow">{work.smallThingsHeading}</p>
@@ -135,6 +158,11 @@ export default function WorkPage() {
             <Spotlight key={r.client} as="article" className="rounded-2xl p-6">
               <h3 className="text-lg font-semibold">{r.client}</h3>
               <p className="mt-2 text-sm text-muted">{r.what}</p>
+              {r.note && (
+                <p className="mt-2 text-sm text-muted">
+                  <Prose text={r.note} />
+                </p>
+              )}
               <dl className="mt-6 space-y-4">
                 {(r.figures ?? []).map((f) => (
                   <div key={f.label} className="flex items-baseline justify-between gap-4 border-t hairline pt-3">

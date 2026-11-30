@@ -7,10 +7,11 @@ export type Project = {
   cta?: string;
   status?: string;
   wide?: boolean;
+  side?: boolean;
 };
 
 export type Figure = { to: number; prefix?: string; suffix?: string; decimals?: number; label: string };
-export type Receipt = { client: string; what: string; href: string; figures: Figure[] };
+export type Receipt = { client: string; what: string; href: string; figures: Figure[]; note?: string };
 export type Skill = { title: string; blurb: string; items: string[] };
 export type SmallThing = { name: string; what: string };
 export type Piece = { href: string; n: string; title: string; note: string; tags: string[] };
@@ -83,6 +84,7 @@ export type WorkContent = {
   index: IndexItem[];
   built: SectionCopy;
   projects: Project[];
+  sideProjectsHeading?: string;
   smallThingsHeading: string;
   smallThings: SmallThing[];
   receiptsSection: SectionCopy;

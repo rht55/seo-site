@@ -49,7 +49,9 @@ export default function About() {
             {facts.map((f) => (
               <div key={f.label}>
                 <dt className="eyebrow">{f.label}</dt>
-                <dd className="mt-1">{f.value}</dd>
+                <dd className="mt-1">
+                  <Prose text={f.value} />
+                </dd>
               </div>
             ))}
             <div>
