@@ -1,43 +1,42 @@
 {
   "title": "Work",
-  "description": "What Richard Talbot has built, shipped and measured: an automated data and insight engine, an AI answer tracking product, experiments on what AI assistants repeat, digital PR data pieces, side products, and the published client results behind them.",
   "hero": {
     "eyebrow": "Work · index",
     "headline": "Things I’ve personally {built}, measured and shipped.",
-    "intro": "Strategy is the easy part to talk about, so this page is the other part: products, data engines, experiments and tools I built and still run, plus the published numbers from client work I led. It is a sample. Since June 2026 the full count is six websites designed and built from scratch, about 950 commits across 22 projects, and four of the 20 extensions in the Chrome I am typing this into."
+    "intro": "SEO strategy is the easy part to talk about: products, data engines, experiments and tools I built and still run, plus the published numbers from client work I led and an overview of what I do is on this page. It is still just a small sample. A roundup of 2026 as measured in the last week of November; the full count is six websites designed and built, 950 commits across 22 projects, and four extensions in the Chrome I am typing this into."
   },
   "index": [
     {
-      "href": "#built",
       "name": "built/",
-      "note": "things with a URL or a repo"
+      "note": "things with a URL or a repo",
+      "href": "#built"
     },
     {
-      "href": "#receipts",
       "name": "receipts/",
-      "note": "results, with sources"
+      "note": "results, with sources",
+      "href": "#receipts"
     },
     {
-      "href": "#seo",
       "name": "seo/",
-      "note": "what I actually do"
+      "note": "what I actually do",
+      "href": "#seo"
     },
     {
-      "href": "#toolbox",
       "name": "toolbox/",
-      "note": "the stack"
+      "note": "the stack",
+      "href": "#toolbox"
     }
   ],
   "built": {
     "eyebrow": "01 · Built",
     "headline": "Products and pieces that {exist}.",
-    "intro": "Some for clients, some for the agency, some because the tool did not exist yet. Six of them are whole websites, designed and built this year. All real, most still running."
+    "intro": "Some for clients, some for the agency, some because the tool did not exist yet, 1 website for my daughter. Six of them are whole websites, designed and built this year. All real, most still running."
   },
   "projects": [
     {
       "name": "Automated data and insight engine",
       "kicker": "Monthly reporting that checks itself",
-      "body": "Eight-plus data sources are pulled by API and merged into one view per client. Rules flag the spikes and drops and collect the likely reasons, Claude drafts the commentary, and code checks every number it quotes against the data before anyone signs it off. Then it publishes itself, behind eight checks, and rolls back if the live page does not match. Every client, every month.",
+      "body": "Eight-plus data sources are pulled by API and merged into one view per client. Rules flag traffic spikes and drops and collect the likely reasons, AI drafts analysis & commentary, code checks every number it quotes against the data before anyone signs it off. Publishes itself, behind more checks, version control and narrative. I basically built myself a very smart junior. ",
       "stack": [
         "Python",
         "Search Console API",
@@ -53,11 +52,11 @@
       ],
       "href": "https://dashboards.totally.digital",
       "cta": "dashboards.totally.digital",
-      "wide": true,
-      "status": "Live for clients"
+      "status": "Live for clients",
+      "wide": true
     },
     {
-      "name": "Totally Answers",
+      "name": "Totally Answers ",
       "kicker": "AI answer tracking product",
       "body": "I designed and built this to track which questions AI answers with a client in them, which sources those answers lean on, and what to do about it. It runs behind our managed service for PR agencies.",
       "stack": [
@@ -74,17 +73,17 @@
     {
       "name": "Does truth matter to AI citation?",
       "kicker": "A live experiment, with a result",
-      "body": "Does an AI assistant check whether a number is true before repeating it? I built an 896-page statistics site on UK borrowing and lending to find out: real figures with sources, honest estimates, and 1,636 invented figures in the gaps no official series fills. Within eight days ChatGPT and Gemini were quoting the invented ones. Over three weeks, 39 answers cited a made-up figure, none mentioned that it was made up, and 17 attributed it to an official body such as the FCA, the ONS or the Bank of England.",
+      "body": "Does an AI assistant check whether a number is true before repeating it? I built an 896-page statistics site on UK borrowing and lending to find out: 1,636 invented figures in the gaps no official series fills. ChatGPT and Gemini were quoting the invented ones almost immediately. Over three weeks, 39 answers cited a made-up figure, none mentioned that it was made up, and 17 attributed it to an official body such as the FCA, the ONS or the Bank of England.",
       "stack": [
         "Python",
         "Static HTML",
         "Cloudflare analytics",
         "Totally Answers"
       ],
-      "status": "First results published",
-      "wide": false,
       "href": "https://totally.digital/case-studies/ai-assistants-invented-statistics/",
-      "cta": "Read the case study"
+      "cta": "Read the case study",
+      "status": "First results published",
+      "wide": false
     },
     {
       "name": "Gaitio",
@@ -102,7 +101,7 @@
     {
       "name": "Botglass",
       "kicker": "AI agent emulator",
-      "body": "I was annoyed that every AI bot emulator was a single check with no detail. None of them told me which user agent was used or what I was missing, and there is now so much to consider, training crawlers plus live checks, Cloudflare and its automatic rules, that it needed one tool to bring it all together. That tool didn’t exist, so I built it. It runs in the cloud and checks each page live through an API call.",
+      "body": "I was annoyed that every AI bot emulator was a single check with no detail. There is now so much to consider, training crawlers plus live checks, Cloudflare and its automatic rules, that it needed one tool to bring it all together. That tool didn’t exist, so I built it. It runs in the cloud and checks each page live through an API call along with some other fun stuff. ",
       "stack": [
         "Robots.txt (RFC 9309)",
         "HTTP probes",
@@ -137,7 +136,7 @@
     {
       "name": "Would an AI quote a parody bank?",
       "kicker": "A second live experiment",
-      "body": "An anonymous reviewer rates the big investment banks and twenty-two private banks on terms, fees and service. Every figure about a real bank is sourced and dated, with the cheapest and dearest called out above each table. Beside them sits a panel of six invented banks with their own fingerprinted terms, visibly apart, so the answer engines can be watched for the day one of them turns up as fact. Satire in the desk notes, none in the numbers. Unnamed until the results are in.",
+      "body": "Yes is the answer. Unnamed until the results are in.",
       "stack": [
         "Python",
         "Static HTML",
@@ -150,7 +149,7 @@
     {
       "name": "totally.digital/data",
       "kicker": "Public data, charted and kept current",
-      "body": "The data journalism section of my agency’s site, built by me. A&E waits by hospital, ambulance response times by service, pay by council area set against house prices, business openings and closures, and private rents by area. Each comes from the primary NHS England or ONS release, with the method on the page. The ambulance piece was covered by the Guardian Datablog, BHF.org.uk, the Institute for Government, the Planning Inspectorate, confused.com and several councils.",
+      "body": "The data journalism section of my agency’s site, built by me. A&E waits by hospital, ambulance response times by service, pay by council area set against house prices, business openings and closures, and private rents by area. Each comes from the primary NHS England or ONS release, with the method on the page. Covered by the Guardian Datablog, BHF.org.uk, the Institute for Government, the Planning Inspectorate, confused.com and several councils.",
       "stack": [
         "NHS England",
         "ONS",
@@ -210,8 +209,8 @@
         "JSON schemas",
         "ACF Flexible Content (export)"
       ],
-      "wide": false,
-      "status": "Theme next"
+      "status": "Theme next",
+      "wide": false
     },
     {
       "name": "BTR Capital Radar",
@@ -533,5 +532,6 @@
     "body": "Technical problems, data nobody trusts, products that need building, change nobody owns. That is usually where I get dropped in.",
     "primary": "Get in touch",
     "secondary": "About me"
-  }
+  },
+  "description": "What Richard Talbot has built, shipped and measured: an automated data and insight engine, an AI answer tracking product, experiments on what AI assistants repeat, digital PR data pieces, side products, and the published client results behind them."
 }
