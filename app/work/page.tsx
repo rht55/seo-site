@@ -4,7 +4,7 @@ import Spotlight from "../../components/Spotlight";
 import CountUp from "../../components/CountUp";
 import Marquee from "../../components/Marquee";
 import { Accent } from "../../components/Inline";
-import { work } from "../../content";
+import { work, cardId } from "../../content";
 import type { Project, Receipt, Skill, SmallThing, IndexItem } from "../../content/types";
 
 export const metadata: Metadata = {
@@ -80,7 +80,7 @@ export default function WorkPage() {
       <Section id="built" eyebrow={work.built.eyebrow} title={work.built.headline} intro={work.built.intro}>
         <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((p) => (
-            <Spotlight key={p.name} as="li" className={`flex flex-col rounded-2xl p-6 ${p.wide ? "md:col-span-2" : ""}`}>
+            <Spotlight key={p.name} id={cardId(p.name)} as="li" className={`flex scroll-mt-24 flex-col rounded-2xl p-6 ${p.wide ? "md:col-span-2" : ""}`}>
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <p className="eyebrow">{p.kicker}</p>

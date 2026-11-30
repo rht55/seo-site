@@ -35,3 +35,8 @@ export const work: WorkContent = {
   toolboxSection: w.toolboxSection ?? noCopy,
   cta: w.cta ?? { headline: "", body: "", primary: "", secondary: "" },
 };
+
+// The anchor each Work card gets, made from its name: "Gaitio" -> /work#gaitio.
+// Home's "places to start" links use it; npm run check:content fails if one stops matching.
+export const cardId = (name: string) =>
+  name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");

@@ -24,6 +24,22 @@ if (wide.length > 1) problems.push(`more than one double-width card: ${wide.join
 
 const home = JSON.parse(readFileSync(new URL("../content/home.json", import.meta.url), "utf8"));
 
+// Home's "places to start" links jump to a card on /work by its anchor, which is made
+// from the card name (same rule as cardId in content/index.ts). Renaming a card or
+// retyping a link in the CMS would otherwise send the link to the top of the page.
+const cardId = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const ids = projects.map((p) => cardId(p.name ?? ""));
+for (const id of new Set(ids.filter((id, i) => ids.indexOf(id) !== i))) problems.push(`two cards share the anchor #${id}`);
+for (const f of home.featured ?? []) {
+  const href = f.href ?? "";
+  if (!href) problems.push(`home: "${f.title}" has no link`);
+  else if (href.startsWith("/work")) {
+    const hash = href.split("#")[1];
+    if (!hash) problems.push(`home: "${f.title}" links to the top of /work, not to a card`);
+    else if (!ids.includes(hash)) problems.push(`home: "${f.title}" links to ${href} but no card has that anchor (cards: ${ids.join(", ")})`);
+  }
+}
+
 // Claims that reviews have caught as untrue before (28 Nov 2026): the data engine has
 // hand-built readers, not a plug-in for "any" source. Add a pattern here whenever a
 // review finds a new over-claim, so it cannot come back.
