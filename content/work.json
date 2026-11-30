@@ -105,6 +105,16 @@
       "wide": false
     },
     {
+      "name": "Labrador",
+      "kicker": "Chrome extension for real ChatGPT answers",
+      "body": "The API and the app give different answers, and clients read the app. Labrador captures real chatgpt.com answers and the sources they cite to CSV, then pushes them into Totally Answers. My original idea that others then decided to copy / promote better.",
+      "stack": [
+        "Chrome MV3",
+        "TypeScript"
+      ],
+      "wide": false
+    },
+    {
       "name": "Automated data and insight engine",
       "kicker": "Monthly reporting that checks itself",
       "body": "Eight-plus data sources are pulled by API and merged into one view per client. Rules flag traffic spikes and drops and collect the likely reasons, AI drafts analysis & commentary, code checks every number it quotes against the data before anyone signs it off. Publishes itself, behind more checks, version control and narrative. I basically built myself a very smart junior. ",
@@ -125,16 +135,6 @@
       "cta": "dashboards.totally.digital",
       "status": "Live for clients",
       "wide": true
-    },
-    {
-      "name": "Labrador",
-      "kicker": "Chrome extension for real ChatGPT answers",
-      "body": "The API and the app give different answers, and clients read the app. Labrador captures real chatgpt.com answers and the sources they cite to CSV, then pushes them into Totally Answers. My original idea that others then decided to copy / promote better.",
-      "stack": [
-        "Chrome MV3",
-        "TypeScript"
-      ],
-      "wide": false
     },
     {
       "name": "AI answer data crunch",
