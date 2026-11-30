@@ -16,8 +16,7 @@ export type Skill = { title: string; blurb: string; items: string[] };
 export type SmallThing = { name: string; what: string };
 export type Piece = { href: string; n: string; title: string; note: string; tags: string[] };
 export type Fact = { label: string; value: string };
-export type Tile = { big: string; small: string };
-export type Featured = { href: string; title: string; note: string };
+export type Tile = { big: string; small: string; href?: string };
 export type IndexItem = { href: string; name: string; note: string };
 
 /*
@@ -46,8 +45,6 @@ export type HomeContent = {
   photoAlt: string;
   sticker?: string;
   tiles: Tile[];
-  recentHeading: string;
-  featured: Featured[];
 };
 
 export type AboutContent = {

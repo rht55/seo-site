@@ -26,7 +26,7 @@ if (wide.length > 1) problems.push(`more than one double-width card: ${wide.join
 
 const home = JSON.parse(readFileSync(new URL("../content/home.json", import.meta.url), "utf8"));
 
-// Home's "places to start" links jump to a card on /work by its anchor, which is made
+// Home's tiles link to a section or a card on /work by its anchor; a card's anchor is made
 // from the card name (same rule as cardId in content/index.ts). Renaming a card or
 // retyping a link in the CMS would otherwise send the link to the top of the page.
 const cardId = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
@@ -40,7 +40,8 @@ const ids = projects.map((p) => cardId(p.name ?? ""));
 for (const id of new Set(ids.filter((id, i) => ids.indexOf(id) !== i))) problems.push(`two cards share the anchor #${id}`);
 for (const id of ids.filter((id) => RESERVED.includes(id) || !id)) problems.push(`a card name gives the anchor "#${id}", which the page already uses or is empty`);
 const PAGES = ["/", "/work", "/about", "/contact", "/lab", "/lab/search-history", "/lab/deindexed"];
-for (const f of home.featured ?? []) {
+for (const t of home.tiles ?? []) {
+  const f = { title: t.big, href: t.href };
   const href = f.href ?? "";
   if (!href) problems.push(`home: "${f.title}" has no link`);
   else if (/^https?:\/\//.test(href)) continue; // fetched with the other links below
@@ -72,7 +73,7 @@ for (const f of ["site", "home", "about", "work", "contact", "lab"]) {
 const links = [
   ...projects.filter((p) => p.href).map((p) => [p.name, p.href]),
   ...(work.receipts ?? []).map((r) => [r.client, r.href]),
-  ...(home.featured ?? []).filter((f) => /^https?:/.test(f.href ?? "")).map((f) => [`home: ${f.title}`, f.href]),
+  ...(home.tiles ?? []).filter((t) => /^https?:/.test(t.href ?? "")).map((t) => [`home: ${t.big}`, t.href]),
 ];
 // Links written into the copy itself as [text](https://...). Only three fields turn
 // that into a link (About paragraphs, About facts, a receipt's extra line); anywhere

@@ -3,41 +3,31 @@
   "headline": "Richard {H} Talbot",
   "intro": [
     "I have worked in SEO and digital marketing in different forms since 2012 and spent ten-plus years inside a software development company, which means I can talk to a board as well as read the server logs; I tend to end up working on the changes nobody else owns, in what I like to call the messy middle.",
-    "I run Totally Digital, a digital marketing agency in London. Lately that has meant a lot of building things and not having to wait for developers: a self-checking reporting engine that pulls in data sources that were never previously connected, a product that tracks what AI assistants say about brands, and an experiment where I created two websites and ended up with ChatGPT and Gemini repeating statistics I had made up within eight days and crediting them to the Bank of England."
+    "I run Totally Digital, a digital marketing agency in London. Lately that has meant a lot of building things and not having to wait for developers."
   ],
   "primaryCta": "See the work",
-  "secondaryCta": "Get in touch",
+  "secondaryCta": "About",
   "photoAlt": "Richard Talbot in a dinner suit, sitting under a parasol",
   "tiles": [
     {
       "big": "Client Results",
-      "small": "+800% organic traffic for M&C Saatchi Performance"
+      "small": "+800% organic traffic for M&C Saatchi Performance",
+      "href": "/work#receipts"
     },
     {
       "big": "Latest Experiment",
-      "small": "8 days for ChatGPT and Gemini to start repeating statistics I had invented"
+      "small": "8 days for ChatGPT and Gemini to start repeating statistics I had invented",
+      "href": "/work#does-truth-matter-to-ai-citation"
     },
     {
       "big": "What's Shippin'",
-      "small": "950 commits across 22 projects so far in 2026 "
-    }
-  ],
-  "recentHeading": "Three places to start",
-  "featured": [
-    {
-      "title": "The data and insight engine",
-      "note": "Eight-plus data sources, one report, no copy and paste",
-      "href": "/work#automated-data-and-insight-engine"
+      "small": "950 commits across 22 projects so far in 2026 ",
+      "href": "/work#built"
     },
     {
-      "title": "Gaitio",
-      "note": "Tracks what AI assistants say about a brand, and where they got it",
-      "href": "/work#gaitio"
-    },
-    {
-      "title": "We made up 1,636 statistics",
-      "note": "ChatGPT and Gemini believed us within eight days",
-      "href": "/work#does-truth-matter-to-ai-citation"
+      "big": "The Day Job",
+      "small": "Technical SEO, AI search, digital PR and content, since 2012",
+      "href": "/work#seo"
     }
   ]
 }

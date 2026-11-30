@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import Spotlight from "../components/Spotlight";
 import { Accent } from "../components/Inline";
 import { home } from "../content";
-import type { Tile, Featured } from "../content/types";
+import type { Tile } from "../content/types";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -12,7 +12,6 @@ export const metadata: Metadata = {
 
 export default function Home() {
   const tiles: Tile[] = home.tiles ?? [];
-  const featured: Featured[] = home.featured ?? [];
   return (
     <>
       <section className="relative pt-16 sm:pt-24">
@@ -37,7 +36,7 @@ export default function Home() {
                 {home.primaryCta} <span aria-hidden>→</span>
               </Link>
               <Link
-                href="/contact"
+                href="/about"
                 className="inline-flex items-center rounded-full border hairline px-5 py-2.5 text-sm font-medium transition hover:border-accent"
               >
                 {home.secondaryCta}
@@ -61,37 +60,19 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="reveal mt-20 grid gap-4 sm:grid-cols-3">
+      <ul className={`reveal mt-20 grid gap-4 sm:grid-cols-2 ${tiles.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}>
         {tiles.map((t) => (
-          <div key={t.big} className="rounded-2xl border hairline p-5">
-            <p className="font-mono text-2xl font-semibold tabular-nums">{t.big}</p>
-            <p className="mt-1 text-sm text-muted">{t.small}</p>
-          </div>
+          <Spotlight key={t.big} as="li" className="rounded-2xl">
+            <Link href={t.href ?? "/work"} className="flex h-full flex-col p-5">
+              <span className="font-mono text-2xl font-semibold tabular-nums">{t.big}</span>
+              <span className="mt-1 flex-1 text-sm text-muted">{t.small}</span>
+              <span className="mt-4 text-sm text-accent" aria-hidden>
+                See it →
+              </span>
+            </Link>
+          </Spotlight>
         ))}
-      </section>
-
-      <section className="reveal mt-20">
-        <div className="mb-6 flex items-end justify-between gap-4">
-          <div>
-            <p className="eyebrow">Recent</p>
-            <h2 className="mt-2 text-2xl font-semibold sm:text-3xl">{home.recentHeading}</h2>
-          </div>
-          <Link href="/work" className="link-underline text-sm">
-            All work
-          </Link>
-        </div>
-        <ul className="grid gap-4 md:grid-cols-3">
-          {featured.map((f) => (
-            <Spotlight key={f.title} as="li" className="rounded-2xl">
-              <Link href={f.href ?? "/"} className="block p-6">
-                <h3 className="text-lg font-semibold">{f.title}</h3>
-                <p className="mt-1 text-sm text-muted">{f.note}</p>
-                <span className="mt-4 inline-block text-sm text-accent">Open →</span>
-              </Link>
-            </Spotlight>
-          ))}
-        </ul>
-      </section>
+      </ul>
     </>
   );
 }

@@ -11,7 +11,7 @@ All the copy lives in `content/*.json`. The code reads it; the design does not c
 Conventions inside the text:
 - Wrap the word that should be italic and green in curly braces: `the gap {between} strategy`.
 - A link is written `[the words](https://the-url)`. It only works in About paragraphs, About side panel facts and the extra line on a case study result.
-- The three Home "places to start" links point at a Work card: `/work#` then the card name in lower case with hyphens (`/work#gaitio`). Rename a card and its link needs retyping.
+- The Home tiles each link into the Work page: a section (`/work#built`, `/work#receipts`, `/work#seo`, `/work#toolbox`) or a card, which is `/work#` then the card name in lower case with hyphens (`/work#gaitio`). Rename a card and a tile that links to it needs retyping.
 - Project cards with Side project ticked show under the second heading on the Work page.
 - Project cards: leave Link empty for no link; leave Status empty for no badge; Double-width card is only for one card at a time.
 

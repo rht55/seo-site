@@ -44,11 +44,11 @@ content:
         label: Sticker on the photo
         type: string
       - name: tiles
-        label: Three fact tiles
+        label: Tiles under the intro (each links into the Work page)
         type: object
         list:
           min: 3
-          max: 3
+          max: 4
           collapsible:
             summary: "{big}"
         fields:
@@ -58,24 +58,8 @@ content:
           - name: small
             label: Small text
             type: string
-      - name: recentHeading
-        label: Heading above the three cards
-        type: string
-      - name: featured
-        label: Three cards
-        type: object
-        list:
-          min: 3
-          max: 3
-          collapsible:
-            summary: "{title}"
-        fields:
-          - name: title
-            type: string
-          - name: note
-            type: string
           - name: href
-            label: "Link. For a Work card: /work# then the card name in lower case, hyphens for spaces, no punctuation, like /work#gaitio"
+            label: "Link. A Work section (/work#built, /work#receipts, /work#seo, /work#toolbox) or a Work card: /work# then the card name in lower case, hyphens for spaces, no punctuation, like /work#gaitio"
             type: string
 
   - name: about
