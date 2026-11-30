@@ -34,28 +34,6 @@
   },
   "projects": [
     {
-      "name": "Automated data and insight engine",
-      "kicker": "Monthly reporting that checks itself",
-      "body": "Eight-plus data sources are pulled by API and merged into one view per client. Rules flag traffic spikes and drops and collect the likely reasons, AI drafts analysis & commentary, code checks every number it quotes against the data before anyone signs it off. Publishes itself, behind more checks, version control and narrative. I basically built myself a very smart junior. ",
-      "stack": [
-        "Python",
-        "Search Console API",
-        "GA4",
-        "Ahrefs",
-        "AccuRanker",
-        "Semrush",
-        "Claude API",
-        "Automated QA",
-        "SQLite",
-        "Vercel",
-        "Fly.io"
-      ],
-      "href": "https://dashboards.totally.digital",
-      "cta": "dashboards.totally.digital",
-      "status": "Live for clients",
-      "wide": true
-    },
-    {
       "name": "Totally Answers ",
       "kicker": "AI answer tracking product",
       "body": "I designed and built this to track which questions AI answers with a client in them, which sources those answers lean on, and what to do about it. It runs behind our managed service for PR agencies.",
@@ -68,6 +46,34 @@
         "Docker"
       ],
       "status": "With clients since July 2026",
+      "wide": false
+    },
+    {
+      "name": "totally.digital/data",
+      "kicker": "Public data, charted and kept current",
+      "body": "The data journalism section of my agency’s site, built by me. A&E waits by hospital, ambulance response times by service, pay by council area set against house prices, business openings and closures, and private rents by area. Each comes from the primary NHS England or ONS release, with the method on the page. Covered by the Guardian Datablog, BHF.org.uk, the Institute for Government, the Planning Inspectorate, confused.com and several councils.",
+      "stack": [
+        "NHS England",
+        "ONS",
+        "SVG",
+        "Vanilla JS",
+        "WordPress REST"
+      ],
+      "href": "https://totally.digital/data/",
+      "cta": "totally.digital/data",
+      "wide": false
+    },
+    {
+      "name": "Botglass",
+      "kicker": "AI agent emulator",
+      "body": "I was annoyed that every AI bot emulator was a single check with no detail. There is now so much to consider, training crawlers plus live checks, Cloudflare and its automatic rules, that it needed one tool to bring it all together. That tool didn’t exist, so I built it. It runs in the cloud and checks each page live through an API call along with some other fun stuff. ",
+      "stack": [
+        "Robots.txt (RFC 9309)",
+        "HTTP probes",
+        "Rendering"
+      ],
+      "href": "https://totally.digital/tools/botglass/",
+      "cta": "Try Botglass",
       "wide": false
     },
     {
@@ -99,17 +105,26 @@
       "wide": false
     },
     {
-      "name": "Botglass",
-      "kicker": "AI agent emulator",
-      "body": "I was annoyed that every AI bot emulator was a single check with no detail. There is now so much to consider, training crawlers plus live checks, Cloudflare and its automatic rules, that it needed one tool to bring it all together. That tool didn’t exist, so I built it. It runs in the cloud and checks each page live through an API call along with some other fun stuff. ",
+      "name": "Automated data and insight engine",
+      "kicker": "Monthly reporting that checks itself",
+      "body": "Eight-plus data sources are pulled by API and merged into one view per client. Rules flag traffic spikes and drops and collect the likely reasons, AI drafts analysis & commentary, code checks every number it quotes against the data before anyone signs it off. Publishes itself, behind more checks, version control and narrative. I basically built myself a very smart junior. ",
       "stack": [
-        "Robots.txt (RFC 9309)",
-        "HTTP probes",
-        "Rendering"
+        "Python",
+        "Search Console API",
+        "GA4",
+        "Ahrefs",
+        "AccuRanker",
+        "Semrush",
+        "Claude API",
+        "Automated QA",
+        "SQLite",
+        "Vercel",
+        "Fly.io"
       ],
-      "href": "https://totally.digital/tools/botglass/",
-      "cta": "Try Botglass",
-      "wide": false
+      "href": "https://dashboards.totally.digital",
+      "cta": "dashboards.totally.digital",
+      "status": "Live for clients",
+      "wide": true
     },
     {
       "name": "Labrador",
@@ -144,21 +159,6 @@
         "Totally Answers"
       ],
       "status": "In progress",
-      "wide": false
-    },
-    {
-      "name": "totally.digital/data",
-      "kicker": "Public data, charted and kept current",
-      "body": "The data journalism section of my agency’s site, built by me. A&E waits by hospital, ambulance response times by service, pay by council area set against house prices, business openings and closures, and private rents by area. Each comes from the primary NHS England or ONS release, with the method on the page. Covered by the Guardian Datablog, BHF.org.uk, the Institute for Government, the Planning Inspectorate, confused.com and several councils.",
-      "stack": [
-        "NHS England",
-        "ONS",
-        "SVG",
-        "Vanilla JS",
-        "WordPress REST"
-      ],
-      "href": "https://totally.digital/data/",
-      "cta": "totally.digital/data",
       "wide": false
     },
     {
