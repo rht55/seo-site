@@ -36,7 +36,7 @@
     {
       "name": "Totally Answers",
       "kicker": "AI answer tracking product",
-      "body": "I designed and built this to track which questions AI answers with a client in them, which sources those answers lean on, and what to do about it. It runs behind our managed service for PR agencies.",
+      "body": "Every other tool gave a score, and the scores meant nothing if you understood what was going on behind them: the scraping, the new indexes being created, the different search engines underneath, the SERP poisoning, the referrer data being removed. Try to make a score from that and it is meaningless. I wanted a list of actions aimed at people doing actual work, not just numbers to report. So that is what this does: which questions AI answers with a client in them, which sources those answers lean on, and what to do about each one. It runs behind our managed service for PR agencies.",
       "stack": [
         "Next.js",
         "TypeScript",
@@ -94,7 +94,7 @@
     {
       "name": "Gaitio",
       "kicker": "AI visibility for PR agencies",
-      "body": "Every AI answer has a source. Gaitio, our AI visibility service for PR agencies, reads the answers in ChatGPT, Gemini, Claude, Perplexity and Google AI Overviews, shows the pages each one was built from, and turns them into a work list a PR team can pitch against, with a client-ready file every month. Launched on gaitio.com in November 2026.",
+      "body": "Totally Answers needed a front door that PR agencies would recognise as theirs, so it got its own name and site. Gaitio reads the answers in ChatGPT, Gemini, Claude, Perplexity and Google AI Overviews, shows the pages each answer was built from, and turns that into a list a PR team can pitch against. Launched on gaitio.com in November 2026.",
       "stack": [
         "Static site",
         "Cloudflare Workers"
@@ -138,8 +138,8 @@
     },
     {
       "name": "AI answer data crunch",
-      "kicker": "Bulk AI answer analysis, every month",
-      "body": "Every month the AI answer data for every client is crunched against other providers: where the client is included, which pages the answers draw on, and which targets to go after next. Each client gets a decisions file, and every analysis gets an independent check before it lands. Feedback from the team and the client goes back in, so it gets sharper each month.",
+      "kicker": "Recipe of targets and the fixes based on historical data (bulk collection)",
+      "body": "The PR-led AI answer report, crunched against other providers: where the client is included, the pages the answers draw on. A decisions file per client vs other tools. An independent check reads each analysis before it lands: recursive self-improvement of data based on feedback from the team and the client.",
       "stack": [
         "Python",
         "Totally Answers API",
@@ -178,7 +178,7 @@
     {
       "name": "Release watcher",
       "kicker": "The charts update themselves",
-      "body": "A schedule reads the NHS England and ONS release pages, records a new edition, rebuilds the affected piece, checks it, re-renders the images and then promotes it. A second script updates the live pages over the WordPress API. It runs to the official release calendar, so it is not burning tokens on days when nothing has changed.",
+      "body": "A schedule reads the NHS England and ONS release pages, records a new edition, rebuilds the affected piece, checks it, re-renders the images and then promotes it. A second script updates the live pages over the WordPress API. It runs to a release calendar so I don’t waste valuable tokens.",
       "stack": [
         "Python",
         "Scheduled runs",
@@ -188,22 +188,23 @@
       "wide": false
     },
     {
-      "name": "Reading 28 agency websites",
-      "kicker": "For an agency network’s member portal",
-      "body": "A members’ portal for an international network of communications agencies (unnamed, for now). Before asking 27 agencies to fill in a 36-field form for every case study, I had a pipeline read their 28 websites first: every page fetched, every case study pulled out by line number so nothing is retyped, and every passage checked back against its page. It found 266 case studies. An independent check of 796 judgements found 19 wrong, none serious.",
+      "name": "Agency network engine",
+      "kicker": "The backend a global agency network runs on",
+      "body": "This is the whole engine for a global network of independent PR agencies, 27 of them across 23 countries. We built the backend that drives the business: the portal every agency signs in to, the database of who does what and where, the crawlers that read each member’s website, and the public site that is built from it. One example: instead of asking every agency to fill in a 36-field form per case study, a pipeline read their websites and pulled out 266 case studies, each one checked back against its page. Unnamed for now.",
       "stack": [
         "Python",
         "Headless Chrome",
         "Claude",
-        "Firebase"
+        "Firebase",
+        "Cloud Run"
       ],
       "status": "In progress",
       "wide": false
     },
     {
-      "name": "WordPress-ready section system",
-      "kicker": "Built to port to WordPress",
-      "body": "The Gaitio site is built as a library of 23 page sections, each with its own schema, markup and styles. A build step turns the schemas into an ACF Flexible Content field group and the pages into import files, so a WordPress theme can adopt the site section for section. The field group and import files are generated. The PHP theme is next.",
+      "name": "Automated WordPress templates",
+      "kicker": "Weeks of developer work, compressed to a process",
+      "body": "Turning a finished design into WordPress templates is normally weeks of developer work: every section rebuilt by hand, every field set up in the admin. I compressed that into a structured process. The site is designed as sections, 23 of them for Gaitio, each with its own schema, markup and styles, and a build step generates the WordPress field groups and import files from them.",
       "stack": [
         "Node",
         "JSON schemas",
@@ -215,7 +216,7 @@
     {
       "name": "BTR Capital Radar",
       "kicker": "Companies House surveillance",
-      "body": "Watches UK build-to-rent capital markets for charge registrations, repayments, new SPVs and accounts filings, writes each signal up in a debt analyst’s voice and emails the alert. Cron jobs. No dashboard needed.",
+      "body": "Watches UK build-to-rent capital markets for charge registrations, repayments, new SPVs and accounts filings, writes each signal up in a debt analyst’s voice and emails the alert. Cron jobs, no dashboard needed.",
       "stack": [
         "Next.js",
         "Companies House API",
@@ -227,7 +228,7 @@
     {
       "name": "Lil’ Shelf",
       "kicker": "Free children’s books online",
-      "body": "For the Lils. Stories, rhymes and poems from the public domain, read aloud and browsable by type. Free to read, free to keep, even offline. A public site plus a reading app (PWA) that lives on the home screen.",
+      "body": "For the Lils. Stories, rhymes and poems from the public domain, read aloud and browsable by type. Free to read, free to keep (even when offline). A public site plus a reading app (PWA) that lives on the home screen.",
       "stack": [
         "Next.js",
         "PWA",
@@ -255,7 +256,7 @@
     {
       "name": "Now Then BMX",
       "kicker": "A web archive, rebuilt",
-      "body": "The lost websites of five Northern UK BMX brands, 2000 to 2012, pulled out of the archives and rebuilt so you can click around them again. Six hundred pages and nine hundred images, a capture timeline, an image wall, every lost image marked as lost, and a sourced history of the people and the scene. Months and months of Archive.org trawling, compacted into a couple of days of work.",
+      "body": "Old lost websites of five Northern UK BMX brands, 2000 to 2012, pulled out of the archives and rebuilt so you can click around them again. Six hundred pages and nine hundred images, a capture timeline, an image wall, every lost image marked as lost, and a sourced history of the people and the scene. Months and months of Archive.org trawling compacted into a couple of days of work.",
       "stack": [
         "Python",
         "Wayback Machine",
@@ -270,7 +271,7 @@
     {
       "name": "The Beans",
       "kicker": "A kitchen app",
-      "body": "Recipes imported from a photo, a screenshot or a link, a fuzzy cupboard that knows roughly what is in, a weekly plan, and a shopping list built from the plan minus what you already have. It lives on the home screen as an app and is hooked up to Alexa, so I can speak to my app. In daily use in my house and a few friends’ houses.",
+      "body": "Recipes imported from a photo, a screenshot or a link, a fuzzy cupboard that knows roughly what is in, a weekly plan, and a shopping list built from the plan minus what you already have. Lives on the home screen as an app, hooked up to Alexa so I can speak to my app; it is in daily use in my house and a few friends’ houses.",
       "stack": [
         "Next.js",
         "Supabase",
@@ -285,7 +286,7 @@
     {
       "name": "Deckhand",
       "kicker": "Edtech experiment",
-      "body": "Turns a primary teacher’s English planning into fully scripted lesson decks, a self-marking panel and an exit-ticket loop into the next lesson. Built and piloted in 2026 with a classroom teacher. Oxford graduate. Also my sister.",
+      "body": "Turns a primary teacher’s English planning into fully scripted lesson decks, a self-marking panel and an exit-ticket loop into the next lesson. Built and piloted with a classroom teacher in 2026 (Oxford graduate)... (my sister).",
       "stack": [
         "Next.js",
         "Supabase",
