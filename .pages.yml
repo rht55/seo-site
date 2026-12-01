@@ -121,6 +121,7 @@ content:
             description: "Wrap the italic word in {curly braces}."
           - name: intro
             type: text
+            description: "Links work here: [the words](https://address), or [the words](#seo) to jump down this page."
       - name: index
         label: Jump links under the intro
         type: object

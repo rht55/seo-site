@@ -79,7 +79,7 @@ const links = [
 // that into a link (About paragraphs, About facts, a receipt's extra line); anywhere
 // else it would show as raw brackets. The link must be a full https address with no
 // spaces or brackets in it, because the page cuts the address at the first ")".
-const RENDERS = [/^about\.paragraphs\.\d+$/, /^about\.facts\.\d+\.value$/, /^work\.receipts\.\d+\.note$/];
+const RENDERS = [/^about\.paragraphs\.\d+$/, /^about\.facts\.\d+\.value$/, /^work\.receipts\.\d+\.note$/, /^work\.hero\.intro$/];
 const walk = (v, path) =>
   typeof v === "string" ? [[path, v]] : v && typeof v === "object" ? Object.entries(v).flatMap(([k, x]) => walk(x, `${path}.${k}`)) : [];
 for (const f of ["site", "home", "about", "work", "contact", "lab"]) {
@@ -92,7 +92,14 @@ for (const f of ["site", "home", "about", "work", "contact", "lab"]) {
     if (/ - /.test(text)) problems.push(`${path}: a hyphen with spaces round it is a dash (see docs/STYLE.md)`);
     // Take out every well-formed link; any "](" left over is a link that will not render.
     const strict = [...text.matchAll(/\[([^\[\]]+)\]\((https?:\/\/[^)\s(]+)\)/g)];
-    const rest = text.replace(/\[([^\[\]]+)\]\((https?:\/\/[^)\s(]+)\)/g, "");
+    // A link down the same page, [words](#section), works only in the Work page intro and
+    // must point at a section or card that exists.
+    const jumps = [...text.matchAll(/\[([^\[\]]+)\]\(#([^)\s(]*)\)/g)];
+    for (const j of jumps) {
+      if (path !== "work.hero.intro") problems.push(`${path}: has a [words](#section) link, but this field shows it as raw text`);
+      else if (!ids.includes(j[2]) && !RESERVED.includes(j[2])) problems.push(`${path}: links to #${j[2]}, but the Work page has no section or card with that anchor`);
+    }
+    const rest = text.replace(/\[([^\[\]]+)\]\((https?:\/\/[^)\s(]+)\)/g, "").replace(/\[([^\[\]]+)\]\(#([^)\s(]*)\)/g, "");
     if (/\]\(/.test(rest) || /\]\s\((https?:|www\.|\/|mailto:)/.test(rest))
       problems.push(`${path}: a link is not written as [words](https://address), with no spaces or brackets in the address or the words`);
     if (strict.length && !RENDERS.some((re) => re.test(path))) problems.push(`${path}: has a [words](address) link, but this field shows it as raw text`);

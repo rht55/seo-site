@@ -94,7 +94,7 @@ export default function WorkPage() {
             <h1 className="mt-4 text-5xl font-semibold leading-[1.02] sm:text-6xl lg:text-7xl">
               <Accent text={work.hero.headline} />
             </h1>
-            <p className="mt-6 max-w-xl text-lg text-muted">{work.hero.intro}</p>
+            <p className="mt-6 max-w-xl text-lg text-muted"><Prose text={work.hero.intro} /></p>
           </div>
           <nav aria-label="On this page" className="rounded-2xl border hairline bg-card p-5 font-mono text-sm backdrop-blur">
             <p className="text-muted">$ ls ./work</p>
