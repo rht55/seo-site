@@ -1,8 +1,8 @@
 {
-  "title": "Contact",
-  "description": "Email or LinkedIn. London based, remote friendly. Projects, advisory work and consultancy.",
-  "headline": "{Options}.",
+  "title": "Options",
+  "headline": "{Contact}.",
   "intro": "London, UK. Remote friendly. Projects, advisory work and consultancy.",
   "emailNote": "Best for detailed enquiries.",
-  "linkedinNote": "Best for a quick hello or an intro."
+  "linkedinNote": "Best for a quick hello or an intro.",
+  "description": "Email or LinkedIn. London based, remote friendly. Projects, advisory work and consultancy."
 }
