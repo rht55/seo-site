@@ -112,7 +112,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     <path d="M11.2 8V21.5M11.2 17C11.2 14.5 12.6 13.2 14.4 13.2C16.3 13.2 17.4 14.4 17.4 16.6V21.5" />
                     <path d="M21.3 9.5V18.4C21.3 20 22.1 20.6 23.6 20.6H24.4M18.9 13.4H24.4" />
                   </g>
-                  <rect x="25.8" y="11.6" width="3.7" height="10" fill="currentColor" />
+                  <rect className="cursor-blink" x="25.8" y="11.6" width="3.7" height="10" fill="currentColor" />
                 </svg>
               </span>
               <span className="hidden text-sm text-muted transition-colors group-hover:text-fg sm:inline">
