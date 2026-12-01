@@ -85,6 +85,11 @@ const walk = (v, path) =>
 for (const f of ["site", "home", "about", "work", "contact", "lab"]) {
   const data = JSON.parse(readFileSync(new URL(`../content/${f}.json`, import.meta.url), "utf8"));
   for (const [path, text] of walk(data, f)) {
+    // Stray spaces and a hyphen used as a dash creep in when copy is pasted from a doc
+    // (1 Dec 2026). The STYLE list above already catches real dashes.
+    if (text !== text.trim()) problems.push(`${path}: starts or ends with a space`);
+    if (/ {2}/.test(text)) problems.push(`${path}: has a double space`);
+    if (/ - /.test(text)) problems.push(`${path}: a hyphen with spaces round it is a dash (see docs/STYLE.md)`);
     // Take out every well-formed link; any "](" left over is a link that will not render.
     const strict = [...text.matchAll(/\[([^\[\]]+)\]\((https?:\/\/[^)\s(]+)\)/g)];
     const rest = text.replace(/\[([^\[\]]+)\]\((https?:\/\/[^)\s(]+)\)/g, "");
