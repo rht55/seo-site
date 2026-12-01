@@ -2,7 +2,7 @@
   "title": "Work",
   "hero": {
     "eyebrow": "Work · index",
-    "headline": "The work I can {show} you.",
+    "headline": "The {work}",
     "intro": "SEO and general strategy is the easy part to talk about and the most difficult one to prove: but the products, data engines, experiments and tools I built and still run, plus the published numbers from client work I led and an overview of what I do, are on this page. It is still just a small sample. A roundup of 2026: six websites designed and built, 950 commits across 22 projects, four extensions in the Chrome I am typing this into, alongside [all of the SEO work](#seo)."
   },
   "index": [
@@ -46,7 +46,8 @@
         "Docker"
       ],
       "status": "With clients since July 2026",
-      "wide": false
+      "wide": false,
+      "side": false
     },
     {
       "name": "totally.digital/data",
@@ -61,7 +62,8 @@
       ],
       "href": "https://totally.digital/data/",
       "cta": "totally.digital/data",
-      "wide": false
+      "wide": false,
+      "side": false
     },
     {
       "name": "Botglass",
@@ -74,7 +76,8 @@
       ],
       "href": "https://totally.digital/tools/botglass/",
       "cta": "Try Botglass",
-      "wide": false
+      "wide": false,
+      "side": false
     },
     {
       "name": "Does truth matter to AI citation?",
@@ -89,7 +92,8 @@
       "href": "https://totally.digital/case-studies/ai-assistants-invented-statistics/",
       "cta": "Read the case study",
       "status": "First results published",
-      "wide": false
+      "wide": false,
+      "side": false
     },
     {
       "name": "Gaitio",
@@ -102,7 +106,8 @@
       "href": "https://gaitio.com",
       "cta": "gaitio.com",
       "status": "Live",
-      "wide": false
+      "wide": false,
+      "side": false
     },
     {
       "name": "Labrador",
@@ -112,7 +117,8 @@
         "Chrome MV3",
         "TypeScript"
       ],
-      "wide": false
+      "wide": false,
+      "side": false
     },
     {
       "name": "Automated data and insight engine",
@@ -134,7 +140,8 @@
       "href": "https://dashboards.totally.digital",
       "cta": "dashboards.totally.digital",
       "status": "Live for clients",
-      "wide": true
+      "wide": true,
+      "side": false
     },
     {
       "name": "AI answer data crunch",
@@ -146,7 +153,8 @@
         "Google Drive"
       ],
       "status": "Running monthly",
-      "wide": false
+      "wide": false,
+      "side": false
     },
     {
       "name": "Would an AI quote a parody bank?",
@@ -159,7 +167,8 @@
         "Totally Answers"
       ],
       "status": "In progress",
-      "wide": false
+      "wide": false,
+      "side": false
     },
     {
       "name": "ONS business demography, visualised",
@@ -173,7 +182,8 @@
       ],
       "href": "https://www.365finance.co.uk/business-births-and-deaths/",
       "cta": "See it live",
-      "wide": false
+      "wide": false,
+      "side": false
     },
     {
       "name": "Release watcher",
@@ -185,7 +195,8 @@
         "WordPress REST"
       ],
       "status": "Running weekly",
-      "wide": false
+      "wide": false,
+      "side": false
     },
     {
       "name": "Agency network engine",
@@ -199,7 +210,8 @@
         "Cloud Run"
       ],
       "status": "In progress",
-      "wide": false
+      "wide": false,
+      "side": false
     },
     {
       "name": "Automated WordPress templates",
@@ -211,7 +223,8 @@
         "ACF Flexible Content (export)"
       ],
       "status": "Theme next",
-      "wide": false
+      "wide": false,
+      "side": false
     },
     {
       "name": "BTR Capital Radar",
@@ -335,6 +348,7 @@
     {
       "client": "University of Greenwich",
       "what": "Clearing: titles, URLs, IA, canonicals, redirects, internal links and breadcrumbs across gre.ac.uk.",
+      "note": "[Retained by public tender in 2026](https://www.find-tender.service.gov.uk/Notice/053452-2026)",
       "href": "https://totally.digital/case-studies/greenwich-university/",
       "figures": [
         {
@@ -353,8 +367,7 @@
           "to": 569,
           "label": "ranking clearing keywords, from 246"
         }
-      ],
-      "note": "[Retained by public tender in 2026](https://www.find-tender.service.gov.uk/Notice/053452-2026)"
+      ]
     },
     {
       "client": "M&C Saatchi Performance",
