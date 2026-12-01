@@ -104,8 +104,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="sticky top-0 z-40 border-b hairline bg-bg/70 backdrop-blur-xl">
           <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-3 sm:px-8">
             <HomeLink className="group flex items-center gap-3">
-              <span className="grid h-8 w-8 place-items-center rounded-lg bg-fg font-mono text-[0.7rem] font-semibold tracking-tight text-bg transition-transform group-hover:-rotate-6">
-                RT
+              <span className="grid h-8 w-8 place-items-center rounded-lg bg-fg text-bg transition-transform group-hover:-rotate-6">
+                {/* Same drawing as app/icon.svg: "rht" and a terminal cursor. */}
+                <svg viewBox="0 0 32 32" className="h-8 w-8" role="img" aria-label="RHT">
+                  <g fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round">
+                    <path d="M4 21.5V13M4 17C4 14.4 5.5 13.2 8.2 13.2" />
+                    <path d="M11.2 8V21.5M11.2 17C11.2 14.5 12.6 13.2 14.4 13.2C16.3 13.2 17.4 14.4 17.4 16.6V21.5" />
+                    <path d="M21.3 9.5V18.4C21.3 20 22.1 20.6 23.6 20.6H24.4M18.9 13.4H24.4" />
+                  </g>
+                  <rect x="25.8" y="11.6" width="3.7" height="10" fill="currentColor" />
+                </svg>
               </span>
               <span className="hidden text-sm text-muted transition-colors group-hover:text-fg sm:inline">
                 Richard Talbot
