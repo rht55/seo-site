@@ -6,6 +6,7 @@
 // It checks links and structure only. Whether a claim matches its source is
 // still a human (or reviewer) job: see docs/EDITING.md.
 import { readFileSync } from "node:fs";
+import { CLAIMS } from "./claims.mjs";
 
 const work = JSON.parse(readFileSync(new URL("../content/work.json", import.meta.url), "utf8"));
 const problems = [];
@@ -56,6 +57,7 @@ for (const t of home.tiles ?? []) {
 // Claims that reviews have caught as untrue before (28 Nov 2026): the data engine has
 // hand-built readers, not a plug-in for "any" source. Add a pattern here whenever a
 // review finds a new over-claim, so it cannot come back.
+// Claims that are untrue or go stale, shared with check-robots.mjs, are in scripts/claims.mjs.
 const OVERCLAIMS = [/\bany (data ?sources?|datasets?|APIs?)\b(?! the data lives behind)/i];
 // Advert-speak the style guide rules out (docs/STYLE.md). Add new offenders here.
 const STYLE = [/hand it over/i, /\bslideware\b/i, /\{?\bone\}? person\b/i, /[—–]/, /!/, /\bend to end\b/i, /\bthat mix is the point\b/i, /\bneeds an owner\b/i];
@@ -68,6 +70,10 @@ for (const f of ["site", "home", "about", "work", "contact", "lab"]) {
   for (const re of OVERCLAIMS) {
     const m = text.match(re);
     if (m) problems.push(`${f}.json: over-claim "${m[0]}" (see OVERCLAIMS in scripts/check-content.mjs)`);
+  }
+  for (const { re, why } of CLAIMS) {
+    const m = text.match(re);
+    if (m) problems.push(`${f}.json: "${m[0]}": ${why} (scripts/claims.mjs)`);
   }
 }
 const links = [
