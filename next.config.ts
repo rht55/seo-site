@@ -1,8 +1,22 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async rewrites() {
+    // the family tree is one static file in public/, which is only served at its exact path
+    return [{ source: "/family-tree", destination: "/family-tree/index.html" }];
+  },
   async headers() {
     return [
+      {
+        // the family tree is private to the family: keep it out of the index. No Disallow in
+        // robots.txt, or a crawler would never get to see this header.
+        source: "/family-tree/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      {
+        source: "/family-tree",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
       {
         // the whole game stays out of the index
         source: "/lab/deindexed/:path*",
