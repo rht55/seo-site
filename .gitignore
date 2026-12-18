@@ -42,3 +42,10 @@ next-env.d.ts
 
 # local tooling
 .claude/
+
+# family tree source: never in this public repo (only the encrypted public/family-tree/index.html is)
+family.json
+.passphrase
+passphrase.txt
+*.ged
+family-tree-source-PRIVATE*
