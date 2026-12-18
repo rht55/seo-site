@@ -1,6 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    // one address for the family tree: the file's own path goes to the clean one. Redirects
+    // run on the incoming request only, so the rewrite below can still serve the file.
+    return [{ source: "/family-tree/index.html", destination: "/family-tree", permanent: true }];
+  },
   async rewrites() {
     // the family tree is one static file in public/, which is only served at its exact path
     return [{ source: "/family-tree", destination: "/family-tree/index.html" }];
