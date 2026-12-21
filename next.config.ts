@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/family-tree/index.html", destination: "/family-tree", permanent: true },
       { source: "/family-tree/ingham/index.html", destination: "/family-tree/ingham", permanent: true },
+      { source: "/family-tree/roots/index.html", destination: "/family-tree/roots", permanent: true },
     ];
   },
   async rewrites() {
@@ -15,6 +16,8 @@ const nextConfig: NextConfig = {
     return [
       { source: "/family-tree", destination: "/family-tree/index.html" },
       { source: "/family-tree/ingham", destination: "/family-tree/ingham/index.html" },
+      // /family-tree/roots is a third private page (where the family comes from), built the same way
+      { source: "/family-tree/roots", destination: "/family-tree/roots/index.html" },
     ];
   },
   async headers() {
