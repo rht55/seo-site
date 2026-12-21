@@ -2,8 +2,6 @@
   "title": "About",
   "headline": "About {me}.",
   "paragraphs": [
-    "Since 2012 I have audited websites, planned content and worked out how search engines find and retrieve it. Most of that was never about keywords. It was about whether a machine could get to a page, make sense of it, and trust it enough to show someone. AI assistants have the same problem, so that is now most of what I do.",
-    "What I see most weeks: a site that blocks every bot because the server was being hammered and nobody told marketing; a site built entirely in the browser, so a crawler sees an empty page; a site made with an AI builder that looks finished and can't be found; and a team with no one in charge of any of it. Fewer people will be needed to do this work. Someone still has to own it.",
     "Co-founder and managing director of Totally Digital - I end up between product, marketing, engineering and the board, translating things so other things get done.",
     "The work I like best is the big, untidy kind: data that needs to be understood and translated into business decisions. Migrations, prioritising digital strategy based on budgets, audits, research, project management, informing product teams based on data, re-platforms, user measurement, and AI search.",
     "Off-screen: cycling, coffee (I ran = a mildly successful online specialty coffee shop, for a while), running (short distances), finance and economics, and an unhealthy interest in how AI is changing the world, from well before it was 'cool'... I was emailing Ray Kurzweil at Google in 2013 and reading Superintelligence back in 2018."
@@ -60,5 +58,5 @@
   ],
   "primaryCta": "See what I’ve built",
   "secondaryCta": "Say hello",
-  "description": "Rick Talbot: co-founder and MD of Totally Digital. In search since 2012, checking that websites can be reached, read and understood by search engines and AI assistants. Ten-plus years inside a software development company."
+  "description": "Rick Talbot: co-founder and MD of Totally Digital. In search since 2012, ten-plus years inside a software development company, working across strategy, data, engineering and delivery. Also cycling, coffee, finance and an early interest in AI."
 }
