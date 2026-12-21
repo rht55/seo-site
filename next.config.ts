@@ -4,11 +4,18 @@ const nextConfig: NextConfig = {
   async redirects() {
     // one address for the family tree: the file's own path goes to the clean one. Redirects
     // run on the incoming request only, so the rewrite below can still serve the file.
-    return [{ source: "/family-tree/index.html", destination: "/family-tree", permanent: true }];
+    return [
+      { source: "/family-tree/index.html", destination: "/family-tree", permanent: true },
+      { source: "/family-tree/ingham/index.html", destination: "/family-tree/ingham", permanent: true },
+    ];
   },
   async rewrites() {
     // the family tree is one static file in public/, which is only served at its exact path
-    return [{ source: "/family-tree", destination: "/family-tree/index.html" }];
+    // /family-tree/ingham is a second, separate tree with its own password, built the same way
+    return [
+      { source: "/family-tree", destination: "/family-tree/index.html" },
+      { source: "/family-tree/ingham", destination: "/family-tree/ingham/index.html" },
+    ];
   },
   async headers() {
     return [
