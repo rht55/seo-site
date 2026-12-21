@@ -1,9 +1,9 @@
 {
-  "eyebrow": "Search, AI visibility & Founder · London",
+  "eyebrow": "SEO & Founder · London",
   "headline": "Richard {H} Talbot",
   "intro": [
-    "Before you send people to a website, check it can be found. Search engines and AI assistants can only recommend what they can reach and read, and a surprising number of sites shut them out by accident or show them an empty page.",
-    "I have worked on that plumbing since 2012: SEO, website audits, content and how it gets retrieved, with ten-plus years inside a software development company, so I can talk to a board as well as read the server logs. I run Totally Digital in London, where we check sites, fix them and keep watch."
+    "I have worked in SEO and digital marketing in different forms since 2012 and spent ten-plus years inside a software development company, which means I can talk to a board as well as read the server logs; I tend to end up working on the changes nobody else owns, in what I like to call the messy middle.",
+    "I run Totally Digital, a digital marketing agency in London. Lately that has meant a lot of building things and not having to wait for developers."
   ],
   "primaryCta": "See the work",
   "secondaryCta": "About",
@@ -25,9 +25,9 @@
       "href": "/work#built"
     },
     {
-      "big": "See What AI Sees",
-      "small": "Botglass shows what search and AI crawlers actually get from your site",
-      "href": "https://totally.digital/tools/botglass/"
+      "big": "The Day Job",
+      "small": "Technical SEO, AI search, digital PR and content, since 2012",
+      "href": "/work#seo"
     }
   ]
 }
